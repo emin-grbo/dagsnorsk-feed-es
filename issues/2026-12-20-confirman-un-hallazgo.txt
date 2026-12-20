@@ -1,0 +1,205 @@
+id: 2026-12-20-confirman-un-hallazgo
+date: 2026-12-20
+source: Argentina.gob.ar | Confirman un hallazgo clave sobre el origen de los dinosaurios en el Parque Nacional Talampaya | https://www.argentina.gob.ar/noticias/confirman-un-hallazgo-clave-sobre-el-origen-de-los-dinosaurios-en-el-parque-nacional | CC BY 4.0
+topic: Paleontología | Paleontology
+
+== A2
+title: Un pariente muy cercano de los dinosaurios
+Científicos de Argentina encontraron huesos de un animal muy antiguo en el Parque Nacional Talampaya.
+El animal se llama Lewisuchus admixtus.
+Vivió hace unos 236 millones de años.
+Fue un animal pequeño, de solo un metro de largo.
+Es el pariente más cercano de los dinosaurios que conocemos.
+Vivió entre 3 y 6 millones de años antes de los primeros dinosaurios.
+Por primera vez, los científicos tienen casi todo el esqueleto, con la cabeza y una mano.
+El parque les dio comida, agua y lugares para dormir.
+-- glosses
+pariente = pariente | relative
+cercano = cercano | close
+dinosaurios = dinosaurio | dinosaurs
+científicos = científico | scientists
+argentina = Argentina | Argentina
+encontraron = encontrar | found
+huesos = hueso | bones
+animal = animal | animal
+antiguo = antiguo | old
+parque = parque | park
+nacional = nacional | national
+talampaya = Talampaya | Talampaya
+se = se | itself (se llama = is called)
+llama = llamar | calls (se llama = is called)
+lewisuchus = Lewisuchus | Lewisuchus
+admixtus = admixtus | admixtus
+vivió = vivir | it lived
+hace = hacer | ago (hace ... años = ... years ago)
+unos = un | about
+pequeño = pequeño | small
+metro = metro | metre
+largo = largo | long (de largo = in length)
+conocemos = conocer | we know
+primeros = primero | first
+esqueleto = esqueleto | skeleton
+cabeza = cabeza | head
+mano = mano | hand
+comida = comida | food
+agua = agua | water
+lugares = lugar | places
+dormir = dormir | to sleep
+
+== B1
+title: Un fósil de La Rioja ayuda a entender el origen de los dinosaurios
+Científicos del CONICET descubrieron en el Parque Nacional Talampaya, en La Rioja, los restos casi completos de un Lewisuchus admixtus.
+Este reptil vivió hace unos 236 millones de años.
+Los investigadores confirmaron que es el pariente más cercano de los dinosaurios conocido hasta ahora.
+Por eso es clave para entender el origen de los dinosaurios.
+Por primera vez, reconstruyeron casi todo su esqueleto, con el primer cráneo completo de un antecesor de los dinosaurios.
+Era un animal de apenas un metro de largo, que corría rápido y cazaba otros animales.
+Vivió entre 3 y 6 millones de años antes de la aparición de los primeros dinosaurios.
+El parque dio a los investigadores alojamiento, comida y agua potable.
+El estudio, dirigido por Martín Ezcurra, apareció en una revista científica.
+-- glosses
+fósil = fósil | fossil
+rioja = La Rioja | La Rioja
+ayuda = ayudar | helps
+entender = entender | to understand
+origen = origen | origin
+dinosaurios = dinosaurio | dinosaurs
+científicos = científico | scientists
+conicet = CONICET | CONICET (national research council)
+descubrieron = descubrir | discovered
+parque = parque | park
+nacional = nacional | national
+talampaya = Talampaya | Talampaya
+restos = resto | remains
+completos = completo | complete
+lewisuchus = Lewisuchus | Lewisuchus
+admixtus = admixtus | admixtus
+reptil = reptil | reptile
+vivió = vivir | it lived
+hace = hacer | ago (hace ... años = ... years ago)
+unos = un | about
+investigadores = investigador | researchers
+confirmaron = confirmar | confirmed
+pariente = pariente | relative
+cercano = cercano | close
+conocido = conocido | known
+ahora = ahora | now (hasta ahora = so far)
+eso = ese | that (por eso = that's why)
+clave = clave | key
+reconstruyeron = reconstruir | they reconstructed
+esqueleto = esqueleto | skeleton
+cráneo = cráneo | skull
+completo = completo | complete
+antecesor = antecesor | ancestor
+animal = animal | animal
+apenas = apenas | barely
+metro = metro | metre
+largo = largo | long (de largo = in length)
+corría = correr | ran
+rápido = rápido | fast
+cazaba = cazar | hunted
+animales = animal | animals
+aparición = aparición | appearance
+primeros = primero | first
+alojamiento = alojamiento | accommodation
+comida = comida | food
+agua = agua | water
+potable = potable | drinking (agua potable)
+estudio = estudio | study
+dirigido = dirigir | led
+martín = Martín | Martín
+ezcurra = Ezcurra | Ezcurra
+apareció = aparecer | appeared
+revista = revista | journal
+científica = científico | scientific
+
+== B2
+title: Confirman en Talampaya un hallazgo clave sobre el origen de los dinosaurios
+Científicos del CONICET descubrieron en el Parque Nacional Talampaya, en La Rioja, restos casi completos de un ejemplar de Lewisuchus admixtus.
+El hallazgo permitió determinar que se trata del pariente más cercano de los dinosaurios conocido hasta ahora, una pieza clave para entender el origen evolutivo de estos reptiles.
+Son los restos mejor preservados conocidos de esta especie, que vivió hace aproximadamente 236 millones de años en la Formación Chañares.
+Por primera vez fue posible reconstruir casi por completo su esqueleto, incluidos el primer cráneo completo y la primera mano conocida de un precursor de los dinosaurios.
+Era un pequeño depredador de apenas un metro de largo, corredor y veloz, que vivió entre 3 y 6 millones de años antes de los primeros dinosaurios.
+Durante las campañas de investigación, el parque brindó a los investigadores alojamiento, agua potable, comida y equipos de comunicación.
+El hallazgo muestra también la importancia de esta área protegida, Patrimonio Mundial de la UNESCO.
+El trabajo, encabezado por Martín Ezcurra, fue publicado en una revista científica.
+-- glosses
+confirman = confirmar | they confirm
+talampaya = Talampaya | Talampaya
+hallazgo = hallazgo | find
+clave = clave | key
+origen = origen | origin
+dinosaurios = dinosaurio | dinosaurs
+científicos = científico | scientists
+conicet = CONICET | CONICET (national research council)
+descubrieron = descubrir | discovered
+parque = parque | park
+nacional = nacional | national
+rioja = La Rioja | La Rioja
+restos = resto | remains
+completos = completo | complete
+ejemplar = ejemplar | specimen
+lewisuchus = Lewisuchus | Lewisuchus
+admixtus = admixtus | admixtus
+permitió = permitir | made it possible
+determinar = determinar | to determine
+se = se | itself (se trata de = it is)
+trata = tratar | deals (se trata de = it is)
+pariente = pariente | relative
+cercano = cercano | close
+conocido = conocido | known
+ahora = ahora | now (hasta ahora = so far)
+pieza = pieza | piece
+entender = entender | to understand
+evolutivo = evolutivo | evolutionary
+reptiles = reptil | reptiles
+mejor = mejor | best
+preservados = preservado | preserved
+conocidos = conocido | known
+especie = especie | species
+vivió = vivir | lived
+hace = hacer | ago (hace ... años = ... years ago)
+aproximadamente = aproximadamente | approximately
+formación = formación | Formation
+chañares = Chañares | Chañares
+posible = posible | possible
+reconstruir = reconstruir | to reconstruct
+completo = completo | complete (por completo = fully)
+esqueleto = esqueleto | skeleton
+incluidos = incluido | including
+cráneo = cráneo | skull
+mano = mano | hand
+conocida = conocido | known
+precursor = precursor | forerunner
+pequeño = pequeño | small
+depredador = depredador | predator
+apenas = apenas | barely
+metro = metro | metre
+largo = largo | long (de largo = in length)
+corredor = corredor | runner
+veloz = veloz | fast
+primeros = primero | first
+campañas = campaña | campaigns
+investigación = investigación | research
+brindó = brindar | provided
+investigadores = investigador | researchers
+alojamiento = alojamiento | accommodation
+agua = agua | water
+potable = potable | drinking (agua potable)
+comida = comida | food
+equipos = equipo | equipment
+comunicación = comunicación | communication
+muestra = mostrar | shows
+importancia = importancia | importance
+área = área | area
+protegida = protegido | protected
+patrimonio = patrimonio | heritage
+mundial = mundial | world (Patrimonio Mundial = World Heritage)
+unesco = UNESCO | UNESCO
+trabajo = trabajo | study
+encabezado = encabezar | led
+martín = Martín | Martín
+ezcurra = Ezcurra | Ezcurra
+publicado = publicar | published
+revista = revista | journal
+científica = científico | scientific
