@@ -1,0 +1,190 @@
+id: 2026-12-21-descubren-en-orce
+date: 2026-12-21
+source: Agencia SINC | Descubren en Orce una fortificación de hace 4 500 años | https://www.agenciasinc.es/Noticias/descubren-en-orce-una-fortificacion-de-hace-4-500-anos | CC BY 4.0
+topic: Arqueología | Archaeology
+
+== A2
+title: Encuentran una muralla muy antigua en Orce
+Orce está en la provincia de Granada, en España.
+Un equipo de la Universidad de Granada empezó a excavar allí en octubre de 2026.
+Encontraron una parte grande de una muralla de unos 4500 años.
+Esta parte mide más de 45 metros de largo y casi tres metros de alto.
+Fuera de la muralla, el equipo también encontró una casa de hace unos 4000 años.
+Dentro había piedras para moler cereales, cerámica y dos tumbas de niños.
+En el futuro, el público va a poder visitar el lugar.
+-- glosses
+encuentran = encontrar | they find
+muralla = muralla | wall
+antigua = antiguo | old
+orce = Orce | Orce
+provincia = provincia | province
+granada = Granada | Granada
+españa = España | Spain
+equipo = equipo | team
+universidad = universidad | university
+empezó = empezar | started
+excavar = excavar | to dig
+octubre = octubre | October
+encontraron = encontrar | they found
+grande = grande | big
+unos = un | about
+mide = medir | measures
+metros = metro | metres
+largo = largo | long (de largo = in length)
+alto = alto | high (de alto = in height)
+encontró = encontrar | found
+casa = casa | house
+hace = hacer | ago (hace 4000 años = 4000 years ago)
+piedras = piedra | stones
+moler = moler | to grind
+cereales = cereal | grain
+cerámica = cerámica | pottery
+tumbas = tumba | graves
+niños = niño | children
+futuro = futuro | future
+público = público | public
+visitar = visitar | to visit
+lugar = lugar | place
+
+== B1
+title: Arqueólogos descubren en Orce una muralla de hace 4500 años
+Un equipo de la Universidad de Granada ha descubierto parte de una muralla prehistórica en el Cerro de la Virgen, en Orce.
+La muralla tiene unos 4500 años, y la parte descubierta mide más de 45 metros.
+Las excavaciones empezaron en octubre de 2026.
+Junto a la muralla, por fuera, los arqueólogos encontraron algo que no esperaban: una casa de la Edad del Bronce, de hace unos 4000 años.
+Dentro había molinos de mano, cerámica, pesas de telar y dos tumbas de niños.
+Es la primera vivienda de esa época que aparece en el lugar, porque las excavaciones de los años sesenta y setenta no encontraron ninguna.
+El Ministerio de Cultura ha dado casi un millón de euros para el proyecto.
+El objetivo es abrir el yacimiento al público.
+-- glosses
+arqueólogos = arqueólogo | archaeologists
+descubren = descubrir | discover
+orce = Orce | Orce
+muralla = muralla | wall
+hace = hacer | ago (hace 4000 años = 4000 years ago)
+equipo = equipo | team
+universidad = universidad | university
+granada = Granada | Granada
+descubierto = descubrir | discovered
+prehistórica = prehistórico | prehistoric
+cerro = cerro | hill (Cerro de la Virgen = site name)
+virgen = Virgen | Virgin (Cerro de la Virgen)
+unos = un | about
+descubierta = descubierto | uncovered
+mide = medir | measures
+metros = metro | metres
+excavaciones = excavación | excavations
+empezaron = empezar | began
+octubre = octubre | October
+junto = junto | next to (junto a)
+encontraron = encontrar | they found
+esperaban = esperar | they expected
+casa = casa | house
+edad = edad | age (Edad del Bronce = Bronze Age)
+bronce = bronce | bronze
+molinos = molino | mills (molinos de mano = hand mills)
+mano = mano | hand
+cerámica = cerámica | pottery
+pesas = pesa | weights (pesas de telar = loom weights)
+telar = telar | loom
+tumbas = tumba | graves
+niños = niño | children
+vivienda = vivienda | home
+época = época | period
+aparece = aparecer | appears
+lugar = lugar | site
+sesenta = sesenta | sixties
+setenta = setenta | seventies
+ministerio = ministerio | Ministry
+cultura = cultura | Culture
+dado = dar | given
+euros = euro | euros
+proyecto = proyecto | project
+objetivo = objetivo | goal
+abrir = abrir | to open
+yacimiento = yacimiento | site (archaeological)
+público = público | public
+
+== B2
+title: Hallan en Orce un tramo monumental de una muralla de hace 4500 años
+Una campaña de la Universidad de Granada en el yacimiento del Cerro de la Virgen, en Orce, ha sacado a la luz un tramo monumental de su muralla prehistórica, de unos 4500 años.
+Las excavaciones, retomadas tras más de dos décadas de inactividad, comenzaron en octubre de 2026 y han dejado al descubierto más de 45 metros de muralla.
+La estructura defensiva se construyó entre los años 2550 y 2500 antes de nuestra era y se remodeló dos veces en la Edad del Bronce.
+Junto al lienzo sur, el equipo documentó un hallazgo inesperado: una cabaña adosada al exterior de la fortificación hace unos 4000 años.
+En su interior aparecieron molinos de mano, cerámica, pesas de telar y dos enterramientos infantiles.
+Es el primer espacio doméstico de esa época documentado en el yacimiento, ya que las campañas de los años sesenta y setenta no lograron identificar ninguno.
+El proyecto, con una subvención del Ministerio de Cultura cercana al millón de euros, busca abrir el yacimiento al público.
+-- glosses
+hallan = hallar | they find
+orce = Orce | Orce
+tramo = tramo | section
+monumental = monumental | monumental
+muralla = muralla | wall
+hace = hacer | ago (hace 4000 años = 4000 years ago)
+campaña = campaña | campaign
+universidad = universidad | university
+granada = Granada | Granada
+yacimiento = yacimiento | site (archaeological)
+cerro = cerro | hill (Cerro de la Virgen = site name)
+virgen = Virgen | Virgin (Cerro de la Virgen)
+sacado = sacar | brought (sacar a la luz = to uncover)
+luz = luz | light (sacar a la luz = to uncover)
+prehistórica = prehistórico | prehistoric
+unos = un | about
+excavaciones = excavación | excavations
+retomadas = retomar | resumed
+décadas = década | decades
+inactividad = inactividad | inactivity
+comenzaron = comenzar | began
+octubre = octubre | October
+dejado = dejar | left (dejar al descubierto = to expose)
+descubierto = descubierto | uncovered (al descubierto = exposed)
+metros = metro | metres
+estructura = estructura | structure
+defensiva = defensivo | defensive
+se = se | itself (se construyó = was built)
+construyó = construir | built
+era = era | era (antes de nuestra era = BCE)
+remodeló = remodelar | remodelled
+edad = edad | age (Edad del Bronce = Bronze Age)
+bronce = bronce | bronze
+junto = junto | next to (junto a)
+lienzo = lienzo | stretch of wall
+sur = sur | south
+equipo = equipo | team
+documentó = documentar | recorded
+hallazgo = hallazgo | find
+inesperado = inesperado | unexpected
+cabaña = cabaña | hut
+adosada = adosado | built against
+exterior = exterior | outside
+fortificación = fortificación | fortification
+interior = interior | inside
+aparecieron = aparecer | were found
+molinos = molino | mills (molinos de mano = hand mills)
+mano = mano | hand
+cerámica = cerámica | pottery
+pesas = pesa | weights (pesas de telar = loom weights)
+telar = telar | loom
+enterramientos = enterramiento | burials
+infantiles = infantil | child
+espacio = espacio | space
+doméstico = doméstico | domestic
+época = época | period
+documentado = documentar | recorded
+ya = ya | since (ya que)
+campañas = campaña | campaigns
+sesenta = sesenta | sixties
+setenta = setenta | seventies
+lograron = lograr | managed
+identificar = identificar | to identify
+ninguno = ninguno | any
+proyecto = proyecto | project
+subvención = subvención | grant
+ministerio = ministerio | Ministry
+cultura = cultura | Culture
+cercana = cercano | close (cercana a = nearly)
+euros = euro | euros
+busca = buscar | seeks
+abrir = abrir | to open
+público = público | public

@@ -1,0 +1,230 @@
+id: 2026-12-22-hormigas-de-caceria
+date: 2026-12-22
+source: SciDev.Net | ¿Hormigas de cacería? ¡Beneficio para el manglar!, by Zoraida Portillo, 30 November 2026 | https://www.scidev.net/america-latina/news/hormigas-de-caceria-beneficio-para-el-manglar/ | CC BY 3.0
+topic: Naturaleza | Nature
+
+== A2
+title: Las hormigas dan comida a los peces
+Los manglares son bosques que crecen en el agua, cerca del mar.
+En los manglares de Yucatán, en México, viven hormigas legionarias.
+Miles de estas hormigas cazan juntas.
+Muchos insectos y otros animales pequeños intentan escapar de ellas.
+La mayoría cae al agua.
+Allí son comida para los peces.
+Otros animales, como cocodrilos jóvenes y algunas aves, también llegan.
+Un equipo de científicos de Yucatán estudió esto.
+Cuando las hormigas cazan, los peces cambian su comida.
+Todavía no saben si esta comida extra ayuda a los peces a crecer.
+-- glosses
+hormigas = hormiga | ants
+dan = dar | give
+comida = comida | food
+peces = pez | fish
+manglares = manglar | mangroves
+bosques = bosque | forests
+crecen = crecer | grow
+agua = agua | water
+mar = mar | sea
+yucatán = Yucatán | Yucatán
+méxico = México | Mexico
+viven = vivir | live
+legionarias = legionario | army (hormigas legionarias = army ants)
+miles = mil | thousands
+cazan = cazar | hunt
+juntas = junto | together
+insectos = insecto | insects
+animales = animal | animals
+pequeños = pequeño | small
+intentan = intentar | try
+escapar = escapar | to escape
+ellas = ellas | them
+mayoría = mayoría | majority (la mayoría = most)
+cae = caer | falls
+cocodrilos = cocodrilo | crocodiles
+jóvenes = joven | young
+aves = ave | birds
+llegan = llegar | come
+equipo = equipo | team
+científicos = científico | scientists
+estudió = estudiar | studied
+cambian = cambiar | change
+saben = saber | they know
+extra = extra | extra
+ayuda = ayudar | helps
+crecer = crecer | to grow
+
+== B1
+title: Las hormigas legionarias alimentan a los peces del manglar
+En los manglares de Yucatán, en México, ocurre algo sorprendente.
+Miles de hormigas legionarias cazan juntas entre las ramas y las raíces.
+Insectos, crustáceos y otros pequeños animales huyen, pero pocos logran escapar.
+La mayoría cae al agua, donde se convierte en comida para los peces.
+La caza atrae también a cocodrilos jóvenes y algunas aves.
+Omar Domínguez-Castanedo, que dirige el equipo de investigadores, publicó el descubrimiento en la revista Current Biology.
+Según el estudio, un evento en un ecosistema puede cambiar la alimentación de los ecosistemas vecinos.
+Cuando había caza de hormigas, los peces comían menos detritos y más insectos de tierra.
+Aún no saben si esta comida extra ayuda a los peces a crecer.
+Otro investigador, Salvatore Siciliano, cree que el caso de Yucatán puede ser único.
+-- glosses
+hormigas = hormiga | ants
+legionarias = legionario | army (hormigas legionarias = army ants)
+alimentan = alimentar | feed
+peces = pez | fish
+manglar = manglar | mangrove
+manglares = manglar | mangroves
+yucatán = Yucatán | Yucatán
+méxico = México | Mexico
+ocurre = ocurrir | happens
+sorprendente = sorprendente | surprising
+miles = mil | thousands
+cazan = cazar | hunt
+juntas = junto | together
+ramas = rama | branches
+raíces = raíz | roots
+insectos = insecto | insects
+crustáceos = crustáceo | crustaceans
+pequeños = pequeño | small
+animales = animal | animals
+huyen = huir | flee
+logran = lograr | manage
+escapar = escapar | to escape
+mayoría = mayoría | majority (la mayoría = most)
+cae = caer | falls
+agua = agua | water
+se = se | itself (se convierte en = becomes)
+convierte = convertir | turns (se convierte en = becomes)
+comida = comida | food
+caza = caza | hunt
+atrae = atraer | attracts
+cocodrilos = cocodrilo | crocodiles
+jóvenes = joven | young
+aves = ave | birds
+omar = Omar | Omar
+domínguez-castanedo = Domínguez-Castanedo | Domínguez-Castanedo
+dirige = dirigir | leads
+equipo = equipo | team
+investigadores = investigador | researchers
+publicó = publicar | published
+descubrimiento = descubrimiento | discovery
+revista = revista | journal
+current = Current | Current
+biology = Biology | Biology
+estudio = estudio | study
+evento = evento | event
+ecosistema = ecosistema | ecosystem
+puede = poder | may / can
+cambiar = cambiar | to change
+alimentación = alimentación | feeding
+ecosistemas = ecosistema | ecosystems
+vecinos = vecino | neighbouring
+comían = comer | ate
+detritos = detrito | detritus
+tierra = tierra | land
+saben = saber | they know
+extra = extra | extra
+ayuda = ayudar | helps
+crecer = crecer | to grow
+investigador = investigador | researcher
+salvatore = Salvatore | Salvatore
+siciliano = Siciliano | Siciliano
+cree = creer | thinks
+caso = caso | case
+único = único | unique
+
+== B2
+title: Las incursiones de las hormigas legionarias alimentan a los peces del manglar
+En los manglares de Yucatán, en México, miles de hormigas legionarias se abren paso entre ramas y raíces durante sus incursiones de caza.
+Insectos, crustáceos, arácnidos y otros artrópodos huyen, pero la mayoría cae al agua y termina como alimento de los peces.
+La persecución atrae a cocodrilos jóvenes y ciertas aves, y conecta así las redes alimentarias terrestres y acuáticas.
+El hallazgo, publicado en Current Biology, demuestra que un evento puntual en un ecosistema puede reorganizar la dinámica de alimentación de los ecosistemas vecinos.
+Según su autor principal, Omar Domínguez-Castanedo, este aporte de alimento puede representar una parte considerable de la dieta de los peces.
+El equipo analizó el contenido estomacal de dos especies de peces y comprobó que, durante las incursiones, consumían muchos menos detritos y más artrópodos terrestres.
+Aún queda por resolver qué efecto tendrá este alimento extra a largo plazo.
+Salvatore Siciliano, de la Fiocruz de Brasil, que no participó en el estudio, cree que el fenómeno podría ser singular y debe evaluarse en otras zonas.
+-- glosses
+incursiones = incursión | raids
+hormigas = hormiga | ants
+legionarias = legionario | army (hormigas legionarias = army ants)
+alimentan = alimentar | feed
+peces = pez | fish
+manglar = manglar | mangrove
+manglares = manglar | mangroves
+yucatán = Yucatán | Yucatán
+méxico = México | Mexico
+miles = mil | thousands
+se = se | themselves (se abren paso = make their way)
+abren = abrir | open (se abren paso = make their way)
+paso = paso | way (abrirse paso = make one's way)
+ramas = rama | branches
+raíces = raíz | roots
+caza = caza | hunting
+insectos = insecto | insects
+crustáceos = crustáceo | crustaceans
+arácnidos = arácnido | arachnids
+artrópodos = artrópodo | arthropods
+huyen = huir | flee
+mayoría = mayoría | majority (la mayoría = most)
+cae = caer | falls
+agua = agua | water
+termina = terminar | ends up
+alimento = alimento | food
+persecución = persecución | chase
+atrae = atraer | attracts
+cocodrilos = cocodrilo | crocodiles
+jóvenes = joven | young
+ciertas = cierto | certain
+aves = ave | birds
+conecta = conectar | connects
+así = así | thus
+redes = red | webs (redes alimentarias = food webs)
+alimentarias = alimentario | food
+terrestres = terrestre | land
+acuáticas = acuático | aquatic
+hallazgo = hallazgo | finding
+publicado = publicar | published
+current = Current | Current
+biology = Biology | Biology
+demuestra = demostrar | shows
+evento = evento | event
+puntual = puntual | one-off
+ecosistema = ecosistema | ecosystem
+reorganizar = reorganizar | to reorganise
+dinámica = dinámica | dynamics
+alimentación = alimentación | feeding
+ecosistemas = ecosistema | ecosystems
+vecinos = vecino | neighbouring
+autor = autor | author
+principal = principal | lead
+omar = Omar | Omar
+domínguez-castanedo = Domínguez-Castanedo | Domínguez-Castanedo
+aporte = aporte | supply
+representar = representar | to make up
+considerable = considerable | considerable
+dieta = dieta | diet
+equipo = equipo | team
+analizó = analizar | analysed
+contenido = contenido | contents
+estomacal = estomacal | stomach
+especies = especie | species
+comprobó = comprobar | confirmed
+consumían = consumir | they ate
+detritos = detrito | detritus
+queda = quedar | remains (queda por resolver = remains to be solved)
+resolver = resolver | to solve
+efecto = efecto | effect
+tendrá = tener | will have
+extra = extra | extra
+largo = largo | long (a largo plazo = in the long term)
+plazo = plazo | term (a largo plazo = in the long term)
+salvatore = Salvatore | Salvatore
+siciliano = Siciliano | Siciliano
+fiocruz = Fiocruz | Fiocruz
+brasil = Brasil | Brazil
+participó = participar | took part
+estudio = estudio | study
+cree = creer | thinks
+fenómeno = fenómeno | phenomenon
+podría = poder | could
+singular = singular | unique
+evaluarse = evaluar | to be assessed
+zonas = zona | areas

@@ -1,0 +1,202 @@
+id: 2026-12-23-medicos-advierten-sobre
+date: 2026-12-23
+source: Agencia SINC | Médicos advierten sobre el riesgo de lesiones por aperturas de champán en Navidad | https://www.agenciasinc.es/Noticias/medicos-advierten-sobre-el-riesgo-de-lesiones-por-aperturas-de-champan-en-navidad | CC BY 4.0
+topic: Salud | Health
+
+== A2
+title: Un corcho de champán puede dañar los ojos
+Dos médicos escribieron sobre un caso en una revista.
+Un hombre de 80 años abrió una botella de champán.
+El corcho salió muy rápido y le golpeó el ojo izquierdo.
+Sintió dolor y dejó de ver bien.
+Los médicos lo operaron.
+Tres meses después, su visión mejoró, pero no completamente.
+Un corcho puede ir a más de 50 km por hora.
+Los médicos dan consejos: hay que enfriar la botella antes de abrirla.
+Es bueno poner una toalla sobre el corcho.
+No hay que apuntar la botella hacia otras personas.
+-- glosses
+corcho = corcho | cork
+champán = champán | champagne
+dañar = dañar | to damage
+ojos = ojo | eyes
+médicos = médico | doctors
+escribieron = escribir | wrote
+caso = caso | case
+revista = revista | journal
+hombre = hombre | man
+abrió = abrir | opened
+botella = botella | bottle
+salió = salir | came out
+rápido = rápido | fast
+le = le | him (le golpeó el ojo = hit his eye)
+golpeó = golpear | hit
+ojo = ojo | eye
+izquierdo = izquierdo | left
+sintió = sentir | he felt
+dolor = dolor | pain
+dejó = dejar | stopped (dejar de = to stop)
+lo = lo | him
+operaron = operar | operated on
+visión = visión | sight
+mejoró = mejorar | improved
+completamente = completamente | completely
+ir = ir | to travel
+km = kilómetro | km
+por = por | per
+hora = hora | hour
+consejos = consejo | tips
+hay = haber | one must (hay que = must)
+enfriar = enfriar | to chill
+abrirla = abrir | opening it
+bueno = bueno | good
+poner = poner | to put
+toalla = toalla | towel
+apuntar = apuntar | to point
+
+== B1
+title: Los corchos de champán pueden causar lesiones graves en los ojos
+Dos médicos publicaron en la revista BMJ Case Reports el caso de un hombre herido por un corcho de champán.
+El hombre, de 80 años, llegó a urgencias porque el corcho le había golpeado el ojo izquierdo.
+Sentía dolor y veía mal.
+Dos días después, los médicos descubrieron que tenía un desprendimiento de retina y lo operaron.
+Tres meses más tarde, su visión había mejorado, aunque no volvió a ser como antes.
+Según David Ramsey, de la Universidad de Tufts, un corcho puede superar los 50 km/h.
+Si la botella está cerca, la persona no tiene tiempo de parpadear.
+Estas lesiones son raras, pero hay informes de otros 43 casos.
+Los expertos recomiendan enfriar la botella antes de abrirla y poner una toalla sobre el corcho.
+-- glosses
+corchos = corcho | corks
+champán = champán | champagne
+causar = causar | to cause
+lesiones = lesión | injuries
+graves = grave | serious
+ojos = ojo | eyes
+médicos = médico | doctors
+publicaron = publicar | published
+revista = revista | journal
+bmj = BMJ | BMJ
+case = Case | Case
+reports = Reports | Reports
+caso = caso | case
+hombre = hombre | man
+herido = herido | injured
+corcho = corcho | cork
+llegó = llegar | arrived
+urgencias = urgencias | emergency room
+le = le | him (le había golpeado el ojo = had hit his eye)
+había = haber | had
+golpeado = golpear | hit
+ojo = ojo | eye
+izquierdo = izquierdo | left
+sentía = sentir | he felt
+dolor = dolor | pain
+veía = ver | he saw
+descubrieron = descubrir | found out
+desprendimiento = desprendimiento | detachment
+retina = retina | retina
+lo = lo | him
+operaron = operar | operated on
+tarde = tarde | late (más tarde = later)
+visión = visión | sight
+mejorado = mejorar | improved
+volvió = volver | returned (volver a ser = to be again)
+david = David | David
+ramsey = Ramsey | Ramsey
+universidad = universidad | University
+tufts = Tufts | Tufts
+superar = superar | to exceed
+km/h = kilómetro por hora | km per hour
+botella = botella | bottle
+tiempo = tiempo | time
+parpadear = parpadear | to blink
+raras = raro | rare
+informes = informe | reports
+casos = caso | cases
+expertos = experto | experts
+recomiendan = recomendar | recommend
+enfriar = enfriar | chilling
+abrirla = abrir | opening it
+poner = poner | putting
+toalla = toalla | towel
+
+== B2
+title: Los corchos de champán, un peligro para los ojos en las fiestas
+Dos médicos advierten en la revista BMJ Case Reports sobre el peligro de los corchos que salen disparados al abrir una botella de champán.
+Los especialistas trataron a un hombre de 80 años: un corcho le había golpeado el ojo izquierdo y le provocó un desprendimiento de retina.
+Fue operado y, tres meses después, su visión había mejorado, aunque no recuperó la agudeza visual.
+Según David Ramsey, de la Universidad de Tufts, en Estados Unidos, un corcho puede superar los 50 km/h e impactar antes de que la persona tenga tiempo de parpadear.
+Aunque la lesión es poco frecuente, hay registros de otros 43 casos similares.
+Los expertos recomiendan enfriar la botella antes de abrirla, cubrir el corcho con una toalla y apuntar la botella lejos de uno mismo y de los demás.
+Ramsey aconseja, además, no agitarla como en la Fórmula 1, porque así resulta más difícil controlar la salida del corcho y del líquido.
+-- glosses
+corchos = corcho | corks
+champán = champán | champagne
+peligro = peligro | danger
+ojos = ojo | eyes
+fiestas = fiesta | holidays
+médicos = médico | doctors
+advierten = advertir | warn
+revista = revista | journal
+bmj = BMJ | BMJ
+case = Case | Case
+reports = Reports | Reports
+salen = salir | fly out (salir disparado = to shoot out)
+disparados = disparado | shot out (salir disparado = to shoot out)
+al = a | when (al abrir = when opening)
+abrir = abrir | opening
+botella = botella | bottle
+especialistas = especialista | specialists
+trataron = tratar | treated
+hombre = hombre | man
+corcho = corcho | cork
+le = le | him (le había golpeado el ojo = had hit his eye)
+había = haber | had
+golpeado = golpear | hit
+ojo = ojo | eye
+izquierdo = izquierdo | left
+provocó = provocar | caused
+desprendimiento = desprendimiento | detachment
+retina = retina | retina
+operado = operar | operated on
+visión = visión | sight
+mejorado = mejorar | improved
+recuperó = recuperar | he regained
+agudeza = agudeza | sharpness (agudeza visual = visual acuity)
+visual = visual | visual
+david = David | David
+ramsey = Ramsey | Ramsey
+universidad = universidad | University
+tufts = Tufts | Tufts
+estados = estado | States (Estados Unidos = United States)
+unidos = unido | United (Estados Unidos = United States)
+superar = superar | to exceed
+km/h = kilómetro por hora | km per hour
+impactar = impactar | to strike
+tenga = tener | has
+tiempo = tiempo | time
+parpadear = parpadear | to blink
+lesión = lesión | injury
+poco = poco | little (poco frecuente = uncommon)
+frecuente = frecuente | common
+registros = registro | records
+casos = caso | cases
+similares = similar | similar
+expertos = experto | experts
+recomiendan = recomendar | recommend
+enfriar = enfriar | chilling
+abrirla = abrir | opening it
+cubrir = cubrir | covering
+toalla = toalla | towel
+apuntar = apuntar | pointing
+uno = uno | one (uno mismo = oneself)
+mismo = mismo | self (uno mismo = oneself)
+demás = demás | others (los demás = other people)
+aconseja = aconsejar | advises
+agitarla = agitar | shaking it
+fórmula = Fórmula 1 | Formula (Fórmula 1 = Formula One)
+resulta = resultar | it is
+difícil = difícil | difficult
+controlar = controlar | to control
+salida = salida | exit
+líquido = líquido | liquid
