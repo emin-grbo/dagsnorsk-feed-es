@@ -1,0 +1,238 @@
+id: 2026-12-25-ecuador-fue-pionero
+date: 2026-12-25
+source: Global Voices | Ecuador fue pionero en Latinoamérica en etiquetado de alimentos; ahora ya dar el siguiente paso, by O Joio E O Trigo | https://es.globalvoices.org/2026/12/22/ecuador-fue-pionero-en-latinoamerica-en-etiquetado-de-alimentos-ahora-ya-dar-el-siguiente-paso/ | CC BY 3.0
+topic: Alimentación | Food
+
+== A2
+title: Las etiquetas de la comida en Ecuador
+En Ecuador, muchos empaques de comida tienen barras rojas, amarillas y verdes.
+Los colores dicen si un producto tiene mucho azúcar, mucha grasa o mucha sal.
+El país usa este sistema desde 2014.
+Fue el primero de Latinoamérica.
+Fabio da Silva Gomes es experto en nutrición.
+Según él, el sistema tiene problemas.
+Un empaque puede tener varios colores, y comparar es difícil.
+Otros países, como Chile y México, usan etiquetas negras.
+Según Gomes, son más fáciles de entender.
+Pero a veces una familia no puede pagar la comida sana.
+-- glosses
+etiquetas = etiqueta | labels
+comida = comida | food
+ecuador = Ecuador | Ecuador
+empaques = empaque | packages
+barras = barra | bars
+rojas = rojo | red
+amarillas = amarillo | yellow
+verdes = verde | green
+colores = color | colours
+producto = producto | product
+azúcar = azúcar | sugar
+grasa = grasa | fat
+sal = sal | salt
+usa = usar | uses
+sistema = sistema | system
+fue = ser | it was
+latinoamérica = Latinoamérica | Latin America
+fabio = Fabio | Fabio
+da = da | da (part of a surname)
+silva = Silva | Silva
+gomes = Gomes | Gomes
+experto = experto | expert
+nutrición = nutrición | nutrition
+él = él | him
+problemas = problema | problems
+empaque = empaque | package
+comparar = comparar | comparing
+difícil = difícil | difficult
+chile = Chile | Chile
+méxico = México | Mexico
+usan = usar | use
+negras = negro | black
+son = ser | they are
+fáciles = fácil | easy
+entender = entender | to understand
+veces = vez | times (a veces = sometimes)
+familia = familia | family
+pagar = pagar | to pay for
+sana = sano | healthy
+
+== B1
+title: Etiquetas para elegir mejor la comida
+En 2014, Ecuador fue el primer país de Latinoamérica con un sistema sencillo de etiquetas para alimentos procesados.
+El rojo, el amarillo y el verde indican niveles altos, medios y bajos de azúcar, grasa y sal.
+Fabio da Silva Gomes, asesor de la Organización Panamericana de la Salud, explicó que este sistema tenía límites.
+Como un empaque puede mostrar varios colores, es difícil comparar los productos.
+Chile, Uruguay, Argentina, México y Colombia usan etiquetas negras para advertir que un producto tiene demasiado azúcar, sodio o grasa.
+Según los estudios que cita Gomes, estas etiquetas funcionan mejor.
+Sin embargo, una familia puede entender la etiqueta y no poder pagar algo más sano.
+Para Gomes, los Gobiernos pueden cambiar los impuestos para que la comida sana sea más barata.
+-- glosses
+etiquetas = etiqueta | labels
+elegir = elegir | to choose
+mejor = mejor | better
+comida = comida | food
+ecuador = Ecuador | Ecuador
+latinoamérica = Latinoamérica | Latin America
+sistema = sistema | system
+sencillo = sencillo | simple
+alimentos = alimento | foods
+procesados = procesado | processed
+rojo = rojo | red
+amarillo = amarillo | yellow
+verde = verde | green
+indican = indicar | indicate
+niveles = nivel | levels
+altos = alto | high
+medios = medio | medium
+bajos = bajo | low
+azúcar = azúcar | sugar
+grasa = grasa | fat
+sal = sal | salt
+fabio = Fabio | Fabio
+da = da | da (part of a surname)
+silva = Silva | Silva
+gomes = Gomes | Gomes
+asesor = asesor | adviser
+organización = organización | Organization (Organización Panamericana de la Salud = Pan American Health Organization)
+panamericana = panamericano | Pan American
+salud = salud | health
+explicó = explicar | explained
+límites = límite | limits
+como = como | since / because
+empaque = empaque | package
+mostrar = mostrar | show
+colores = color | colours
+difícil = difícil | difficult
+comparar = comparar | to compare
+productos = producto | products
+chile = Chile | Chile
+uruguay = Uruguay | Uruguay
+argentina = Argentina | Argentina
+méxico = México | Mexico
+colombia = Colombia | Colombia
+usan = usar | use
+negras = negro | black
+advertir = advertir | to warn
+producto = producto | product
+demasiado = demasiado | too much
+sodio = sodio | sodium
+estudios = estudio | studies
+cita = citar | cites
+funcionan = funcionar | work
+embargo = embargo | however (sin embargo)
+familia = familia | family
+entender = entender | understand
+etiqueta = etiqueta | label
+pagar = pagar | to pay for
+sano = sano | healthy
+gobiernos = gobierno | governments
+cambiar = cambiar | change
+impuestos = impuesto | taxes
+que = que | that (para que = so that)
+sana = sano | healthy
+barata = barato | cheap
+
+== B2
+title: Ecuador fue pionero en el etiquetado de alimentos, pero las etiquetas no bastan
+En 2014, Ecuador se convirtió en el primer país de Latinoamérica en aplicar un sistema simplificado de información nutricional para alimentos procesados, según la Organización Panamericana de la Salud.
+Las barras rojas, amarillas y verdes de los empaques señalan niveles altos, medios o bajos de azúcar, grasa y sal.
+Fabio da Silva Gomes, asesor regional de la organización, reconoce que Ecuador mejoró el modelo británico, pero sostiene que el semáforo dificulta la comparación rápida entre productos.
+Chile, Uruguay, Argentina, México y Colombia han adoptado, en cambio, etiquetas octogonales negras que, según estudios realizados en la región, permiten identificar con mayor facilidad los productos con exceso de azúcar, sodio o grasas saturadas.
+Gomes advierte que algunas empresas del sector de los ultraprocesados cuestionan las nuevas normas, proponen medidas voluntarias o solicitan demoras de varios años.
+Además, una etiqueta clara no resuelve el problema de las familias que no pueden pagar una alternativa más saludable.
+Gomes propone complementar las advertencias con políticas tributarias y de alimentación escolar.
+-- glosses
+ecuador = Ecuador | Ecuador
+pionero = pionero | pioneer
+etiquetado = etiquetado | labelling
+alimentos = alimento | foods
+etiquetas = etiqueta | labels
+bastan = bastar | are enough
+se = se | itself (se convirtió en = became)
+convirtió = convertir | turned (se convirtió en = became)
+latinoamérica = Latinoamérica | Latin America
+aplicar = aplicar | to apply
+sistema = sistema | system
+simplificado = simplificado | simplified
+información = información | information
+nutricional = nutricional | nutritional
+procesados = procesado | processed
+organización = organización | organization (Organización Panamericana de la Salud = Pan American Health Organization)
+panamericana = panamericano | Pan American
+salud = salud | health
+barras = barra | bars
+rojas = rojo | red
+amarillas = amarillo | yellow
+verdes = verde | green
+empaques = empaque | packages
+señalan = señalar | indicate
+niveles = nivel | levels
+altos = alto | high
+medios = medio | medium
+bajos = bajo | low
+azúcar = azúcar | sugar
+grasa = grasa | fat
+sal = sal | salt
+fabio = Fabio | Fabio
+da = da | da (part of a surname)
+silva = Silva | Silva
+gomes = Gomes | Gomes
+asesor = asesor | adviser
+regional = regional | regional
+reconoce = reconocer | acknowledges
+mejoró = mejorar | improved
+modelo = modelo | model
+británico = británico | British
+sostiene = sostener | maintains
+semáforo = semáforo | traffic light
+dificulta = dificultar | makes difficult
+comparación = comparación | comparison
+rápida = rápido | quick
+productos = producto | products
+chile = Chile | Chile
+uruguay = Uruguay | Uruguay
+argentina = Argentina | Argentina
+méxico = México | Mexico
+colombia = Colombia | Colombia
+adoptado = adoptar | adopted
+cambio = cambio | change (en cambio = by contrast)
+octogonales = octogonal | octagonal
+negras = negro | black
+estudios = estudio | studies
+realizados = realizar | carried out
+región = región | region
+permiten = permitir | make it possible
+identificar = identificar | to identify
+mayor = mayor | greater
+facilidad = facilidad | ease
+exceso = exceso | excess
+sodio = sodio | sodium
+grasas = grasa | fats
+saturadas = saturado | saturated
+advierte = advertir | warns
+empresas = empresa | companies
+sector = sector | sector
+ultraprocesados = ultraprocesado | ultra-processed foods
+cuestionan = cuestionar | question
+nuevas = nuevo | new
+normas = norma | rules
+proponen = proponer | propose
+medidas = medida | measures
+voluntarias = voluntario | voluntary
+solicitan = solicitar | request
+demoras = demora | delays
+etiqueta = etiqueta | label
+clara = claro | clear
+resuelve = resolver | solves
+problema = problema | problem
+familias = familia | families
+pagar = pagar | to pay for
+alternativa = alternativa | alternative
+saludable = saludable | healthy
+propone = proponer | proposes
+complementar = complementar | complementing
+advertencias = advertencia | warnings
+políticas = política | policies
+tributarias = tributario | tax
+alimentación = alimentación | food / meals
+escolar = escolar | school

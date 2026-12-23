@@ -1,0 +1,176 @@
+id: 2026-12-26-brasil-inicia-ensayo
+date: 2026-12-26
+source: SciDev.Net | Brasil inicia ensayo en humanos de vacuna contra la malaria, by Luiz Felipe Fernandes, 22 December 2026 | https://www.scidev.net/america-latina/news/brasil-inicia-ensayo-en-humanos-de-vacuna-contra-la-malaria/ | CC BY 3.0
+topic: Salud | Health
+
+== A2
+title: Brasil va a probar una vacuna contra la malaria
+Algunos mosquitos pueden pasar la malaria a las personas con su picadura.
+Científicos de Brasil crearon una vacuna nueva contra esta enfermedad.
+La vacuna se llama Vivaxin.
+En enero de 2027 van a empezar las pruebas con personas.
+Es la primera prueba de esta vacuna en humanos.
+En el estudio van a participar 48 adultos sanos.
+La mayoría va a recibir la vacuna y los otros, un placebo: una preparación sin vacuna.
+Los científicos quieren saber si la vacuna es segura.
+-- glosses
+brasil = Brasil | Brazil
+probar = probar | to test
+vacuna = vacuna | vaccine
+malaria = malaria | malaria
+mosquitos = mosquito | mosquitoes
+pasar = pasar | to pass on
+picadura = picadura | bite
+científicos = científico | scientists
+crearon = crear | created
+nueva = nuevo | new
+enfermedad = enfermedad | disease
+se = se | itself (se llama = is called)
+llama = llamar | calls (se llama = is called)
+vivaxin = Vivaxin | Vivaxin
+enero = enero | January
+empezar = empezar | to begin
+pruebas = prueba | tests
+prueba = prueba | test
+humanos = humano | humans
+estudio = estudio | study
+participar = participar | to take part
+adultos = adulto | adults
+sanos = sano | healthy
+mayoría = mayoría | majority
+recibir = recibir | to receive
+placebo = placebo | placebo
+preparación = preparación | preparation
+si = si | whether
+segura = seguro | safe
+
+== B1
+title: Brasil probará en humanos una vacuna contra la malaria
+Brasil comenzará en enero de 2027 las pruebas en humanos de Vivaxin, una vacuna contra la malaria.
+La vacuna está diseñada contra el Plasmodium vivax, el parásito que causa más casos de la enfermedad en las Américas.
+En la primera fase participarán 48 voluntarios sanos de entre 18 y 59 años que nunca tuvieron malaria.
+De cada 16 personas, 12 recibirán la vacuna y cuatro, un placebo, es decir, una preparación sin vacuna.
+Durante el estudio, los voluntarios no sabrán si recibieron la vacuna o el placebo.
+El objetivo principal es comprobar que la vacuna es segura.
+Los investigadores también medirán los anticuerpos, porque la vacuna debe ayudar al cuerpo a producirlos.
+Todavía no hay una vacuna aprobada contra este parásito, aunque ya existen dos contra otra especie.
+-- glosses
+brasil = Brasil | Brazil
+probará = probar | will test
+humanos = humano | humans
+vacuna = vacuna | vaccine
+malaria = malaria | malaria
+comenzará = comenzar | will begin
+enero = enero | January
+pruebas = prueba | tests
+vivaxin = Vivaxin | Vivaxin
+diseñada = diseñar | designed
+plasmodium = Plasmodium | Plasmodium
+vivax = vivax | vivax (Plasmodium vivax = a malaria parasite)
+parásito = parásito | parasite
+causa = causar | causes
+más = más | most
+casos = caso | cases
+enfermedad = enfermedad | disease
+américas = América | Americas
+fase = fase | phase
+participarán = participar | will take part
+voluntarios = voluntario | volunteers
+sanos = sano | healthy
+recibirán = recibir | will receive
+placebo = placebo | placebo
+decir = decir | to say (es decir = that is)
+preparación = preparación | preparation
+estudio = estudio | study
+sabrán = saber | will know
+si = si | whether
+recibieron = recibir | they received
+objetivo = objetivo | aim
+principal = principal | main
+comprobar = comprobar | to check
+segura = seguro | safe
+investigadores = investigador | researchers
+medirán = medir | will measure
+anticuerpos = anticuerpo | antibodies
+debe = deber | should
+ayudar = ayudar | help
+cuerpo = cuerpo | body
+producirlos = producir | to produce them
+aprobada = aprobar | approved
+existen = existir | exist
+especie = especie | species
+
+== B2
+title: Brasil ensayará en humanos una vacuna contra la malaria
+Brasil iniciará en enero de 2027 la fase 1 de los ensayos clínicos de Vivaxin, una vacuna experimental contra el Plasmodium vivax, la especie del parásito que con mayor frecuencia causa malaria en las Américas.
+La vacuna, desarrollada en la Universidad de São Paulo, es fruto de más de 15 años de trabajo y nunca se había aplicado en humanos.
+En el ensayo participarán 48 voluntarios sanos de entre 18 y 59 años, divididos en tres grupos según la dosis: 25, 50 o 100 microgramos.
+En cada grupo, 12 personas recibirán la vacuna y cuatro, un placebo, pero ni los participantes ni sus evaluadores sabrán quién recibe qué.
+La vacuna busca generar anticuerpos contra una proteína del parásito para dificultar su entrada en las células del hígado.
+Aunque el objetivo principal es evaluar la seguridad, el equipo también medirá los niveles de anticuerpos.
+Aún no existe una vacuna aprobada contra esta especie, que causó casi el 70 % de los casos estimados en las Américas en 2025.
+-- glosses
+brasil = Brasil | Brazil
+ensayará = ensayar | will test
+humanos = humano | humans
+vacuna = vacuna | vaccine
+malaria = malaria | malaria
+iniciará = iniciar | will begin
+enero = enero | January
+fase = fase | phase
+ensayos = ensayo | trials
+clínicos = clínico | clinical
+vivaxin = Vivaxin | Vivaxin
+experimental = experimental | experimental
+plasmodium = Plasmodium | Plasmodium
+vivax = vivax | vivax (Plasmodium vivax = a malaria parasite)
+especie = especie | species
+parásito = parásito | parasite
+mayor = mayor | greater (con mayor frecuencia = most often)
+frecuencia = frecuencia | frequency
+causa = causar | causes
+américas = América | Americas
+desarrollada = desarrollar | developed
+universidad = universidad | university
+são = São | São (São Paulo)
+paulo = Paulo | Paulo (São Paulo)
+fruto = fruto | result
+trabajo = trabajo | work
+se = se | itself (se había aplicado = had been given)
+había = haber | had
+aplicado = aplicar | given
+ensayo = ensayo | trial
+participarán = participar | will take part
+voluntarios = voluntario | volunteers
+sanos = sano | healthy
+divididos = dividir | divided
+grupos = grupo | groups
+dosis = dosis | dose
+microgramos = microgramo | micrograms
+grupo = grupo | group
+recibirán = recibir | will receive
+placebo = placebo | placebo
+participantes = participante | participants
+evaluadores = evaluador | evaluators
+sabrán = saber | will know
+recibe = recibir | receives
+busca = buscar | aims
+generar = generar | to generate
+anticuerpos = anticuerpo | antibodies
+proteína = proteína | protein
+dificultar = dificultar | to hinder
+entrada = entrada | entry
+células = célula | cells
+hígado = hígado | liver
+objetivo = objetivo | aim
+principal = principal | main
+evaluar = evaluar | to assess
+seguridad = seguridad | safety
+equipo = equipo | team
+medirá = medir | will measure
+niveles = nivel | levels
+existe = existir | exists
+aprobada = aprobar | approved
+causó = causar | caused
+casos = caso | cases
+estimados = estimar | estimated

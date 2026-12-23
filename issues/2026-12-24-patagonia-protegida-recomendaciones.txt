@@ -1,0 +1,239 @@
+id: 2026-12-24-patagonia-protegida-recomendaciones
+date: 2026-12-24
+source: Argentina.gob.ar | Patagonia protegida: Recomendaciones para viajeros que eligen el sur de la Argentina | https://www.argentina.gob.ar/noticias/patagonia-protegida-recomendaciones-para-viajeros-que-eligen-el-sur-de-la-argentina | CC BY 4.0
+topic: Viajes | Travel
+
+== A2
+title: Qué comida no puedes llevar a la Patagonia
+La Patagonia es una región del sur de Argentina.
+Muchas personas viajan allí en las vacaciones de verano.
+El Senasa, un servicio del gobierno, hace controles en carreteras y aeropuertos.
+Los agentes buscan frutas, verduras y carne en los autos y las maletas.
+Algunos alimentos pueden traer plagas y enfermedades malas para el campo.
+No puedes entrar con manzanas, peras o duraznos.
+Tampoco puedes llevar carne fresca con hueso.
+Pero sí puedes llevar arroz, fideos, azúcar y comida cocida.
+En la web del Senasa hay más información.
+-- glosses
+comida = comida | food
+llevar = llevar | to take
+patagonia = Patagonia | Patagonia
+región = región | region
+sur = sur | south
+argentina = Argentina | Argentina
+viajan = viajar | travel
+vacaciones = vacación | holidays
+verano = verano | summer
+senasa = Senasa | Senasa (food safety agency)
+servicio = servicio | service
+gobierno = gobierno | government
+controles = control | checks
+carreteras = carretera | roads
+aeropuertos = aeropuerto | airports
+agentes = agente | officers
+buscan = buscar | look for
+frutas = fruta | fruit
+verduras = verdura | vegetables
+carne = carne | meat
+autos = auto | cars
+maletas = maleta | suitcases
+alimentos = alimento | foods
+traer = traer | to bring
+plagas = plaga | pests
+enfermedades = enfermedad | diseases
+malas = malo | bad
+campo = campo | countryside / farmland
+entrar = entrar | to enter
+manzanas = manzana | apples
+peras = pera | pears
+duraznos = durazno | peaches
+fresca = fresco | fresh
+hueso = hueso | bone
+sí = sí | yes (sí puedes = you can)
+arroz = arroz | rice
+fideos = fideo | noodles / pasta
+azúcar = azúcar | sugar
+cocida = cocido | cooked
+web = web | website
+información = información | information
+
+== B1
+title: Qué alimentos no pueden entrar en la Patagonia
+Quienes viajan a la Patagonia, en el sur de Argentina, pasan por controles sanitarios.
+El Senasa, el servicio argentino de sanidad agroalimentaria, revisa vehículos y equipajes en carreteras y aeropuertos.
+El objetivo es evitar plagas y enfermedades que dañan la agricultura y la ganadería.
+La región está libre de moscas de la fruta y de fiebre aftosa, una enfermedad del ganado.
+Eso ayuda a vender sus productos en los mercados internacionales más exigentes.
+No se pueden llevar manzanas, peras, duraznos ni cerezas, porque estas moscas pueden vivir en esas frutas.
+Tampoco está permitida la carne fresca con hueso.
+En cambio, se pueden llevar arroz, fideos y otros alimentos secos para el consumo personal.
+La carne sin hueso puede entrar si está envasada al vacío y tiene etiqueta.
+-- glosses
+alimentos = alimento | foods
+entrar = entrar | to enter
+patagonia = Patagonia | Patagonia
+quienes = quien | those who
+viajan = viajar | travel
+sur = sur | south
+argentina = Argentina | Argentina
+pasan = pasar | go
+controles = control | checks
+sanitarios = sanitario | health
+senasa = Senasa | Senasa (food safety agency)
+servicio = servicio | service
+argentino = argentino | Argentine
+sanidad = sanidad | health
+agroalimentaria = agroalimentario | agri-food
+revisa = revisar | checks
+vehículos = vehículo | vehicles
+equipajes = equipaje | luggage
+carreteras = carretera | roads
+aeropuertos = aeropuerto | airports
+objetivo = objetivo | aim
+evitar = evitar | to prevent
+plagas = plaga | pests
+enfermedades = enfermedad | diseases
+dañan = dañar | harm
+agricultura = agricultura | crop farming
+ganadería = ganadería | livestock farming
+región = región | region
+libre = libre | free
+moscas = mosca | flies
+fruta = fruta | fruit
+fiebre = fiebre | fever (fiebre aftosa = foot-and-mouth disease)
+aftosa = aftoso | foot-and-mouth (fiebre aftosa)
+enfermedad = enfermedad | disease
+ganado = ganado | livestock
+ayuda = ayudar | helps
+vender = vender | to sell
+productos = producto | products
+mercados = mercado | markets
+internacionales = internacional | international
+más = más | most
+exigentes = exigente | demanding
+se = se | one (se pueden llevar = can be taken)
+llevar = llevar | to take
+manzanas = manzana | apples
+peras = pera | pears
+duraznos = durazno | peaches
+cerezas = cereza | cherries
+vivir = vivir | to live
+frutas = fruta | fruits
+permitida = permitido | allowed
+carne = carne | meat
+fresca = fresco | fresh
+hueso = hueso | bone
+cambio = cambio | change (en cambio = by contrast)
+arroz = arroz | rice
+fideos = fideo | noodles / pasta
+secos = seco | dry
+consumo = consumo | consumption
+personal = personal | personal
+envasada = envasado | packed
+al = a | in the (envasada al vacío = vacuum-packed)
+vacío = vacío | vacuum
+etiqueta = etiqueta | label
+
+== B2
+title: Controles sanitarios para proteger la Patagonia: qué no se puede llevar
+Quienes viajen a la Patagonia argentina durante las fiestas de fin de año y las vacaciones de verano encontrarán controles sanitarios en los puntos de acceso.
+El Senasa, el organismo nacional de sanidad y calidad agroalimentaria, busca evitar el ingreso de plagas y enfermedades perjudiciales para la producción agropecuaria.
+La región cuenta con un estatus sanitario diferenciado del resto del país, lo que favorece el acceso de sus productos a los mercados internacionales más exigentes.
+Está reconocida como área libre de moscas de la fruta y como zona libre de fiebre aftosa sin vacunación.
+En carreteras y aeropuertos, los agentes inspeccionan vehículos y equipajes para detectar frutas, hortalizas, carnes rojas y productos caseros sin identificar.
+Entre los productos prohibidos figuran los cítricos, los duraznos, las cerezas, las manzanas y las peras, además de las carnes frescas con hueso.
+En cambio, se permite el ingreso de alimentos secos, lácteos envasados y comidas cocidas para consumo personal o familiar.
+Los cortes de carne sin hueso deben estar envasados al vacío y rotulados.
+-- glosses
+controles = control | checks
+sanitarios = sanitario | health
+proteger = proteger | to protect
+patagonia = Patagonia | Patagonia
+se = se | one (se permite = is allowed)
+llevar = llevar | to take
+quienes = quien | those who
+viajen = viajar | travel
+argentina = argentino | Argentine
+fiestas = fiesta | holidays
+fin = fin | end
+vacaciones = vacación | holidays
+verano = verano | summer
+encontrarán = encontrar | will find
+puntos = punto | points
+acceso = acceso | access / entry
+senasa = Senasa | Senasa (food safety agency)
+organismo = organismo | agency
+nacional = nacional | national
+sanidad = sanidad | health
+calidad = calidad | quality
+agroalimentaria = agroalimentario | agri-food
+busca = buscar | seeks
+evitar = evitar | to prevent
+ingreso = ingreso | entry
+plagas = plaga | pests
+enfermedades = enfermedad | diseases
+perjudiciales = perjudicial | harmful
+producción = producción | production
+agropecuaria = agropecuario | farming
+región = región | region
+cuenta = contar | has (contar con = to have)
+estatus = estatus | status
+sanitario = sanitario | health
+diferenciado = diferenciado | distinct
+del = de | from the / of the
+resto = resto | rest
+lo = lo | it (lo que = which)
+favorece = favorecer | favours
+productos = producto | products
+mercados = mercado | markets
+internacionales = internacional | international
+más = más | most
+exigentes = exigente | demanding
+está = estar | it is
+reconocida = reconocido | recognised
+área = área | area
+libre = libre | free
+moscas = mosca | flies
+fruta = fruta | fruit
+zona = zona | zone
+fiebre = fiebre | fever (fiebre aftosa = foot-and-mouth disease)
+aftosa = aftoso | foot-and-mouth (fiebre aftosa)
+vacunación = vacunación | vaccination
+carreteras = carretera | roads
+aeropuertos = aeropuerto | airports
+agentes = agente | officers
+inspeccionan = inspeccionar | inspect
+vehículos = vehículo | vehicles
+equipajes = equipaje | luggage
+detectar = detectar | to detect
+frutas = fruta | fruit
+hortalizas = hortaliza | vegetables
+carnes = carne | meats
+rojas = rojo | red
+caseros = casero | homemade
+identificar = identificar | to identify (sin identificar = unlabelled)
+prohibidos = prohibido | banned
+figuran = figurar | are / appear
+cítricos = cítrico | citrus fruits
+duraznos = durazno | peaches
+cerezas = cereza | cherries
+manzanas = manzana | apples
+peras = pera | pears
+frescas = fresco | fresh
+hueso = hueso | bone
+cambio = cambio | change (en cambio = by contrast)
+permite = permitir | allows (se permite = is allowed)
+alimentos = alimento | foods
+secos = seco | dry
+lácteos = lácteo | dairy products
+envasados = envasado | packaged
+comidas = comida | meals / foods
+cocidas = cocido | cooked
+consumo = consumo | consumption
+personal = personal | personal
+familiar = familiar | family
+cortes = corte | cuts
+carne = carne | meat
+al = a | in the (envasados al vacío = vacuum-packed)
+vacío = vacío | vacuum
+rotulados = rotulado | labelled
