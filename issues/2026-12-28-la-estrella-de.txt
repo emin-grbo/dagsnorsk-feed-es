@@ -1,0 +1,212 @@
+id: 2026-12-28-la-estrella-de
+date: 2026-12-28
+source: Agencia SINC | La estrella de Belén no encaja con ningún evento astronómico real | https://www.agenciasinc.es/Noticias/la-estrella-de-belen-no-encaja-con-ningun-evento-astronomico-real | CC BY 4.0
+topic: Astronomía | Astronomy
+
+== A2
+title: ¿Fue real la estrella de Belén?
+La Biblia habla de la estrella de Belén.
+La estrella guía a los Reyes Magos desde Jerusalén y se detiene donde nació Jesús.
+Un científico buscó esa estrella en el cielo de aquella época.
+Estudió 529 millones de posibles caminos de planetas, cometas y otros objetos.
+Ninguno es igual al camino de la estrella.
+Unos van demasiado lento y otros no se detienen en Belén.
+Según el estudio, la estrella probablemente no fue un objeto real.
+Quizás es solo una luz que muestra el camino en una historia.
+-- glosses
+real = real | real
+estrella = estrella | star
+belén = Belén | Bethlehem
+biblia = Biblia | Bible
+habla = hablar | talks
+guía = guiar | guides
+reyes = rey | kings (Reyes Magos = Wise Men)
+magos = mago | wise men (Reyes Magos = Wise Men)
+jerusalén = Jerusalén | Jerusalem
+se = se | itself (se detiene = stops)
+detiene = detener | stops
+nació = nacer | was born
+jesús = Jesús | Jesus
+científico = científico | scientist
+buscó = buscar | looked for
+cielo = cielo | sky
+época = época | time / period
+estudió = estudiar | he studied
+posibles = posible | possible
+caminos = camino | paths
+planetas = planeta | planets
+cometas = cometa | comets
+objetos = objeto | objects
+ninguno = ninguno | none
+igual = igual | equal / the same
+camino = camino | path / way
+demasiado = demasiado | too
+lento = lento | slowly
+detienen = detener | stop
+estudio = estudio | study
+probablemente = probablemente | probably
+objeto = objeto | object
+luz = luz | light
+muestra = mostrar | shows
+historia = historia | story
+
+== B1
+title: Un estudio no encuentra ningún astro como la estrella de Belén
+Según la Biblia, una estrella guio a los Reyes Magos desde Jerusalén hasta Belén y se detuvo donde nació Jesús.
+Ya existían varias explicaciones astronómicas, como cometas o novas, pero ninguna coincidía con todos los detalles.
+Un investigador analizó 529 millones de órbitas posibles entre los años 12 y 1 antes de Cristo.
+Ninguna de las simulaciones coincidía con la descripción, porque los objetos se movían demasiado lento, no aparecían en la dirección correcta o no se detenían en el lugar indicado.
+El autor también comparó la Biblia con 24 textos astronómicos de la Antigua Grecia y encontró un lenguaje diferente.
+Por eso, el estudio sugiere que la estrella es un recurso narrativo y no un fenómeno real.
+Sin embargo, no explica el origen del relato.
+-- glosses
+estudio = estudio | study
+encuentra = encontrar | finds
+ningún = ninguno | any
+astro = astro | celestial body
+estrella = estrella | star
+belén = Belén | Bethlehem
+biblia = Biblia | Bible
+guio = guiar | guided
+reyes = rey | kings (Reyes Magos = Wise Men)
+magos = mago | wise men (Reyes Magos = Wise Men)
+jerusalén = Jerusalén | Jerusalem
+hasta = hasta | to / as far as
+se = se | itself (se detuvo = stopped)
+detuvo = detener | stopped
+nació = nacer | was born
+jesús = Jesús | Jesus
+existían = existir | existed
+explicaciones = explicación | explanations
+astronómicas = astronómico | astronomical
+cometas = cometa | comets
+novas = nova | novae
+coincidía = coincidir | matched
+detalles = detalle | details
+investigador = investigador | researcher
+analizó = analizar | analysed
+órbitas = órbita | orbits
+posibles = posible | possible
+cristo = Cristo | Christ
+simulaciones = simulación | simulations
+descripción = descripción | description
+objetos = objeto | objects
+movían = mover | moved
+demasiado = demasiado | too
+lento = lento | slowly
+aparecían = aparecer | appeared
+dirección = dirección | direction
+correcta = correcto | right
+detenían = detener | stopped
+lugar = lugar | place
+indicado = indicado | indicated
+autor = autor | author
+comparó = comparar | compared
+textos = texto | texts
+astronómicos = astronómico | astronomical
+antigua = antiguo | ancient
+grecia = Grecia | Greece
+encontró = encontrar | found
+lenguaje = lenguaje | language
+diferente = diferente | different
+por = por | for (por eso = that is why)
+sugiere = sugerir | suggests
+recurso = recurso | device
+narrativo = narrativo | narrative
+fenómeno = fenómeno | phenomenon
+real = real | real
+embargo = embargo | however (sin embargo)
+explica = explicar | explains
+origen = origen | origin
+relato = relato | story
+
+== B2
+title: La estrella de Belén no coincide con ningún objeto celeste natural
+La estrella de Belén podría no haber sido un fenómeno astronómico real, sino un recurso narrativo, según un estudio publicado en NPJ Heritage Science.
+El trabajo analizó 529 millones de configuraciones orbitales de astros, planetas y cometas que podrían haberse observado en la ruta a Belén entre los años 12 y 1 antes de Cristo.
+Ninguna se ajustó al relato del Evangelio de Mateo, en el que la estrella conduce a los Reyes Magos y se detiene donde nació Jesús.
+Los objetos simulados se movían demasiado lento, no aparecían en la dirección correcta o no se detenían en el lugar preciso.
+El autor examinó también 24 textos astronómicos de la Antigua Grecia y comprobó que su lenguaje no coincide con el que emplea la Biblia para referirse a la estrella.
+Los resultados sugieren que el pasaje bíblico podría ser más coherente con la narrativa habitual sobre una luz guía.
+No obstante, el análisis se basa en una interpretación concreta del texto y no determina el origen del relato.
+-- glosses
+el = el | the (el que = which / the one that)
+estrella = estrella | star
+belén = Belén | Bethlehem
+coincide = coincidir | matches
+ningún = ninguno | any
+objeto = objeto | object
+celeste = celeste | celestial
+natural = natural | natural
+podría = poder | could / might
+fenómeno = fenómeno | phenomenon
+astronómico = astronómico | astronomical
+real = real | real
+recurso = recurso | device
+narrativo = narrativo | narrative
+estudio = estudio | study
+publicado = publicar | published
+npj = NPJ | NPJ (journal series)
+heritage = Heritage | Heritage (journal name)
+science = Science | Science (journal name)
+trabajo = trabajo | study / work
+analizó = analizar | analysed
+configuraciones = configuración | configurations
+orbitales = orbital | orbital
+astros = astro | celestial bodies
+planetas = planeta | planets
+cometas = cometa | comets
+podrían = poder | could
+haberse = haber | have
+observado = observar | been observed
+ruta = ruta | route
+cristo = Cristo | Christ
+ajustó = ajustar | fitted
+relato = relato | account / story
+evangelio = evangelio | Gospel
+mateo = Mateo | Matthew
+conduce = conducir | leads
+reyes = rey | kings (Reyes Magos = Wise Men)
+magos = mago | wise men (Reyes Magos = Wise Men)
+detiene = detener | stops
+nació = nacer | was born
+jesús = Jesús | Jesus
+objetos = objeto | objects
+simulados = simulado | simulated
+movían = mover | moved
+demasiado = demasiado | too
+lento = lento | slowly
+aparecían = aparecer | appeared
+dirección = dirección | direction
+correcta = correcto | right
+detenían = detener | stopped
+lugar = lugar | place
+preciso = preciso | exact
+autor = autor | author
+examinó = examinar | examined
+textos = texto | texts
+astronómicos = astronómico | astronomical
+antigua = antiguo | ancient
+grecia = Grecia | Greece
+comprobó = comprobar | found / confirmed
+lenguaje = lenguaje | language
+emplea = emplear | uses
+biblia = Biblia | Bible
+referirse = referir | to refer
+resultados = resultado | results
+sugieren = sugerir | suggest
+pasaje = pasaje | passage
+bíblico = bíblico | biblical
+coherente = coherente | consistent
+narrativa = narrativa | narrative
+habitual = habitual | usual
+luz = luz | light
+guía = guía | guiding
+obstante = obstante | however (no obstante)
+análisis = análisis | analysis
+basa = basar | is based
+interpretación = interpretación | interpretation
+concreta = concreto | specific
+texto = texto | text
+determina = determinar | determines
+origen = origen | origin

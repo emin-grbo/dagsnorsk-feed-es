@@ -1,0 +1,208 @@
+id: 2026-12-29-raoni-presente-brasil
+date: 2026-12-29
+source: Global Voices | “Raoni, presente”: Brasil se despide de líder que proyectó la lucha indígena al mundo, by O Joio E O Trigo | https://es.globalvoices.org/2026/12/21/raoni-presente-brasil-se-despide-de-lider-que-proyecto-la-lucha-indigena-al-mundo/ | CC BY 3.0
+topic: Pueblos indígenas | Indigenous peoples
+
+== A2
+title: Brasil se despide del líder indígena Raoni
+El líder indígena Raoni Metuktire murió el 14 de diciembre de 2026.
+Tenía 94 años y estaba enfermo de cáncer.
+Raoni era conocido en todo el mundo.
+Durante más de 70 años luchó por los pueblos indígenas, su tierra y sus ríos.
+También ayudó a hacer la paz entre diferentes pueblos.
+Viajó por Europa con el músico Sting y conoció a dos papas.
+En noviembre de 2026, el presidente Lula visitó a Raoni.
+Lula firmó un documento con los límites de una tierra indígena.
+Raoni creció allí.
+-- glosses
+brasil = Brasil | Brazil
+se = se | itself (se despide de = says goodbye to)
+despide = despedir | says goodbye
+líder = líder | leader
+indígena = indígena | indigenous
+raoni = Raoni | Raoni
+metuktire = Metuktire | Metuktire
+murió = morir | died
+diciembre = diciembre | December
+tenía = tener | had (tenía 94 años = he was 94)
+enfermo = enfermo | ill
+cáncer = cáncer | cancer
+conocido = conocido | known
+todo = todo | whole
+mundo = mundo | world
+luchó = luchar | he fought
+pueblos = pueblo | peoples
+indígenas = indígena | indigenous
+tierra = tierra | land
+ríos = río | rivers
+ayudó = ayudar | he helped
+a = a | to (also used before a person)
+paz = paz | peace
+diferentes = diferente | different
+viajó = viajar | he travelled
+europa = Europa | Europe
+músico = músico | musician
+sting = Sting | Sting
+conoció = conocer | he met
+papas = papa | popes
+noviembre = noviembre | November
+presidente = presidente | president
+lula = Lula | Lula
+visitó = visitar | visited
+firmó = firmar | signed
+documento = documento | document
+límites = límite | boundaries
+creció = crecer | grew up
+
+== B1
+title: Muere Raoni, el líder que llevó la lucha indígena al mundo
+Raoni Metuktire, un importante líder indígena de Brasil, murió de cáncer el 14 de diciembre de 2026, a los 94 años.
+Durante más de 70 años defendió la selva y a los pueblos indígenas que viven en ella.
+Cuando la dictadura militar construyó una carretera que cortó su territorio en dos, Raoni se enfrentó a los soldados.
+También trabajó con otros líderes en el capítulo de la Constitución de 1988 sobre los derechos de los pueblos indígenas.
+Raoni decía que los pueblos indígenas tenían que estar unidos, porque la paz es necesaria para dormir bien y disfrutar la vida.
+Cuando Raoni ya estaba enfermo, el presidente Lula lo visitó y firmó la demarcación de Kapôt Nhĩnore, la tierra donde están enterrados sus padres.
+-- glosses
+muere = morir | dies
+raoni = Raoni | Raoni
+líder = líder | leader
+llevó = llevar | took
+lucha = lucha | struggle
+indígena = indígena | indigenous
+mundo = mundo | world
+metuktire = Metuktire | Metuktire
+importante = importante | important
+brasil = Brasil | Brazil
+murió = morir | died
+cáncer = cáncer | cancer
+diciembre = diciembre | December
+a = a | at / to (also used before a person)
+defendió = defender | he defended
+selva = selva | rainforest
+pueblos = pueblo | peoples
+indígenas = indígena | indigenous
+viven = vivir | live
+ella = ella | it
+dictadura = dictadura | dictatorship
+militar = militar | military
+construyó = construir | built
+carretera = carretera | road
+cortó = cortar | cut
+territorio = territorio | territory
+se = se | himself (se enfrentó a = stood up to)
+enfrentó = enfrentar | confronted
+soldados = soldado | soldiers
+trabajó = trabajar | he worked
+líderes = líder | leaders
+capítulo = capítulo | chapter
+constitución = constitución | constitution
+derechos = derecho | rights
+decía = decir | used to say
+tenían = tener | had (tenían que = had to)
+unidos = unido | united
+paz = paz | peace
+necesaria = necesario | necessary
+dormir = dormir | to sleep
+disfrutar = disfrutar | to enjoy
+vida = vida | life
+enfermo = enfermo | ill
+presidente = presidente | president
+lula = Lula | Lula
+lo = lo | him
+visitó = visitar | visited
+firmó = firmar | signed
+demarcación = demarcación | official marking of boundaries
+kapôt = Kapôt | Kapôt (Kapôt Nhĩnore)
+nhĩnore = Nhĩnore | Nhĩnore (Kapôt Nhĩnore)
+tierra = tierra | land
+enterrados = enterrar | buried
+padres = padre | parents
+
+== B2
+title: Brasil despide a Raoni, el cacique que proyectó la lucha indígena al mundo
+Raoni Metuktire, el principal líder indígena de Brasil, murió el 14 de diciembre de 2026 a los 94 años a causa de un cáncer del sistema digestivo.
+Durante más de 70 años luchó contra las carreteras, la minería y la tala que amenazaban la selva y el modo de vida tradicional de los pueblos indígenas.
+Participó en la elaboración del capítulo de la Constitución de 1988 dedicado a los derechos de estos pueblos y promovió la paz entre distintas etnias.
+“Solo con la paz se puede dormir bien, tener salud y disfrutar la vida”, afirmó en sus memorias.
+Conoció a dos papas y al músico Sting, a quien acompañó en una gira por Europa para defender las tierras indígenas.
+Su relación con el presidente Lula fue especial, aunque no exenta de conflictos, sobre todo por la represa de Belo Monte, inaugurada en 2016.
+El 19 de noviembre de 2026, Lula lo visitó y firmó la demarcación de Kapôt Nhĩnore, el territorio donde están enterrados sus padres.
+-- glosses
+brasil = Brasil | Brazil
+despide = despedir | says goodbye to
+a = a | at / to (also used before a person)
+raoni = Raoni | Raoni
+cacique = cacique | indigenous chief
+proyectó = proyectar | projected
+lucha = lucha | struggle
+indígena = indígena | indigenous
+mundo = mundo | world
+metuktire = Metuktire | Metuktire
+principal = principal | leading
+líder = líder | leader
+murió = morir | died
+diciembre = diciembre | December
+causa = causa | cause (a causa de = because of)
+cáncer = cáncer | cancer
+sistema = sistema | system
+digestivo = digestivo | digestive
+luchó = luchar | he fought
+carreteras = carretera | roads
+minería = minería | mining
+tala = tala | logging
+amenazaban = amenazar | threatened
+selva = selva | rainforest
+modo = modo | way
+vida = vida | life
+tradicional = tradicional | traditional
+pueblos = pueblo | peoples
+indígenas = indígena | indigenous
+participó = participar | he took part
+elaboración = elaboración | drafting
+capítulo = capítulo | chapter
+constitución = constitución | constitution
+dedicado = dedicar | devoted
+derechos = derecho | rights
+promovió = promover | promoted
+paz = paz | peace
+distintas = distinto | different
+etnias = etnia | ethnic groups
+se = se | one (se puede = one can)
+dormir = dormir | sleep
+salud = salud | health
+disfrutar = disfrutar | enjoy
+afirmó = afirmar | he stated
+memorias = memoria | memoirs
+conoció = conocer | he met
+papas = papa | popes
+músico = músico | musician
+sting = Sting | Sting
+quien = quien | whom
+acompañó = acompañar | he accompanied
+gira = gira | tour
+europa = Europa | Europe
+defender = defender | to defend
+tierras = tierra | lands
+relación = relación | relationship
+presidente = presidente | president
+lula = Lula | Lula
+especial = especial | special
+exenta = exento | free
+conflictos = conflicto | conflicts
+sobre = sobre | above (sobre todo = especially)
+todo = todo | all (sobre todo = especially)
+por = por | because of / through
+represa = represa | dam
+belo = Belo | Belo (Belo Monte)
+monte = Monte | Monte (Belo Monte)
+inaugurada = inaugurar | inaugurated
+noviembre = noviembre | November
+lo = lo | him
+visitó = visitar | visited
+firmó = firmar | signed
+demarcación = demarcación | official marking of boundaries
+kapôt = Kapôt | Kapôt (Kapôt Nhĩnore)
+nhĩnore = Nhĩnore | Nhĩnore (Kapôt Nhĩnore)
+territorio = territorio | territory
+enterrados = enterrar | buried
+padres = padre | parents

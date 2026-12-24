@@ -1,0 +1,205 @@
+id: 2026-12-27-con-la-llegada
+date: 2026-12-27
+source: Argentina.gob.ar | Con la llegada de 12 buques y más de 7.500 turistas, el Puerto de Ushuaia se prepara para otro fin de semana de intensa actividad | https://www.argentina.gob.ar/noticias/con-la-llegada-de-12-buques-y-mas-de-7500-turistas-el-puerto-de-ushuaia-se-prepara-para | CC BY 4.0
+topic: Turismo | Tourism
+
+== A2
+title: Doce barcos llegan al puerto de Ushuaia
+Ushuaia está en Tierra del Fuego, en Argentina.
+En diciembre de 2026, su puerto se prepara para un fin de semana con mucho trabajo.
+Van a llegar 12 barcos con más de 7500 turistas.
+En un solo día llegan casi 5000 pasajeros.
+Cada visitante gasta unos 178 dólares por día.
+Ese dinero ayuda a las tiendas, los restaurantes y los hoteles.
+El puerto quiere cuidar a los turistas.
+También va a actuar contra las personas que cierran el paso.
+En esta temporada llegan más barcos y más pasajeros.
+-- glosses
+doce = doce | twelve
+barcos = barco | ships
+llegan = llegar | arrive
+puerto = puerto | port
+ushuaia = Ushuaia | Ushuaia
+tierra = tierra | land (Tierra del Fuego = region of Argentina)
+fuego = fuego | fire (Tierra del Fuego = region of Argentina)
+argentina = Argentina | Argentina
+diciembre = diciembre | December
+se = se | itself (se prepara = gets ready)
+prepara = preparar | prepares (se prepara = gets ready)
+fin = fin | end (fin de semana = weekend)
+trabajo = trabajo | work
+llegar = llegar | to arrive
+turistas = turista | tourists
+solo = solo | single
+pasajeros = pasajero | passengers
+visitante = visitante | visitor
+gasta = gastar | spends
+unos = un | about
+dólares = dólar | dollars
+por = por | per
+dinero = dinero | money
+ayuda = ayudar | helps
+tiendas = tienda | shops
+restaurantes = restaurante | restaurants
+hoteles = hotel | hotels
+cuidar = cuidar | to take care of
+actuar = actuar | to act
+que = que | who
+cierran = cerrar | close / block
+paso = paso | way (cerrar el paso = to block the way)
+temporada = temporada | season
+
+== B1
+title: El puerto de Ushuaia se prepara para recibir a más de 7500 turistas
+El puerto de Ushuaia, en Tierra del Fuego, se preparaba en diciembre de 2026 para un fin de semana intenso.
+Esperaba la llegada de 12 buques y más de 7500 turistas.
+Para que todos puedan circular con seguridad, el puerto trabaja junto con la Prefectura Naval y las navieras.
+Según el Instituto Fueguino de Turismo, cada visitante gasta en promedio 178 dólares por día.
+Si llegan casi 5000 pasajeros en una sola jornada, la economía local puede recibir unos 900.000 dólares.
+Ese dinero beneficia a las tiendas, los restaurantes, el transporte, los hoteles y las excursiones.
+También se prevén medidas y denuncias contra quienes impiden el paso de los turistas.
+En esta temporada, las llegadas de barcos crecieron más de un 10 % y el número de pasajeros, un 3 %.
+-- glosses
+puerto = puerto | port
+ushuaia = Ushuaia | Ushuaia
+se = se | itself (se prepara = gets ready; se prevén = are planned)
+prepara = preparar | prepares (se prepara = gets ready)
+recibir = recibir | to receive
+turistas = turista | tourists
+tierra = tierra | land (Tierra del Fuego = region of Argentina)
+fuego = fuego | fire (Tierra del Fuego = region of Argentina)
+preparaba = preparar | was preparing (se preparaba = was getting ready)
+diciembre = diciembre | December
+fin = fin | end (fin de semana = weekend)
+intenso = intenso | intense / busy
+esperaba = esperar | it was expecting
+llegada = llegada | arrival
+buques = buque | ships
+puedan = poder | can
+circular = circular | to move around
+seguridad = seguridad | safety
+trabaja = trabajar | works
+junto = junto | together
+prefectura = prefectura | prefecture (Prefectura Naval = coast guard)
+naval = naval | naval (Prefectura Naval = coast guard)
+navieras = naviera | shipping companies
+instituto = instituto | institute
+fueguino = fueguino | of Tierra del Fuego
+turismo = turismo | tourism
+visitante = visitante | visitor
+gasta = gastar | spends
+promedio = promedio | average (en promedio = on average)
+dólares = dólar | dollars
+por = por | per
+llegan = llegar | arrive
+pasajeros = pasajero | passengers
+sola = solo | single
+jornada = jornada | day
+economía = economía | economy
+local = local | local
+unos = un | about
+dinero = dinero | money
+beneficia = beneficiar | benefits
+tiendas = tienda | shops
+restaurantes = restaurante | restaurants
+transporte = transporte | transport
+hoteles = hotel | hotels
+excursiones = excursión | excursions
+prevén = prever | plan (se prevén = are planned)
+medidas = medida | measures
+denuncias = denuncia | legal complaints
+impiden = impedir | prevent / block
+paso = paso | passage
+temporada = temporada | season
+llegadas = llegada | arrivals
+barcos = barco | ships
+crecieron = crecer | grew
+número = número | number
+
+== B2
+title: Ushuaia espera 12 buques y más de 7500 turistas en un fin de semana intenso
+El Puerto de Ushuaia coordina tareas de planificación y logística con la Prefectura Naval Argentina, las cámaras empresarias y las navieras ante la llegada de 12 buques y más de 7500 turistas un fin de semana de diciembre de 2026.
+La terminal atraviesa una temporada de crecimiento, con un aumento de más del 10 % en los arribos y del 3 % en los pasajeros.
+Según el Instituto Fueguino de Turismo, el gasto promedio diario es de 178 dólares por visitante, de modo que los casi 5000 pasajeros previstos en una sola jornada aportarían unos 900.000 dólares a la economía local.
+Esa cifra, que no incluye los gastos de la tripulación, refleja el peso de los cruceros en el comercio, la gastronomía y la hotelería.
+Para preservar el desarrollo normal de las operaciones, se prevén medidas administrativas y denuncias judiciales contra quienes impidan el ingreso o dificulten la circulación de los turistas.
+En un mensaje conjunto, varias cámaras del sector señalaron que la situación “impacta de lleno en la dinámica operativa del destino”.
+-- glosses
+ushuaia = Ushuaia | Ushuaia
+espera = esperar | expects
+buques = buque | ships
+turistas = turista | tourists
+fin = fin | end (fin de semana = weekend)
+intenso = intenso | intense / busy
+puerto = puerto | port
+coordina = coordinar | coordinates
+tareas = tarea | tasks
+planificación = planificación | planning
+logística = logística | logistics
+prefectura = prefectura | prefecture (Prefectura Naval = coast guard)
+naval = naval | naval (Prefectura Naval = coast guard)
+argentina = argentino | Argentine
+cámaras = cámara | chambers / associations
+empresarias = empresario | business
+navieras = naviera | shipping companies
+ante = ante | ahead of
+llegada = llegada | arrival
+diciembre = diciembre | December
+terminal = terminal | terminal
+atraviesa = atravesar | is going through
+temporada = temporada | season
+crecimiento = crecimiento | growth
+aumento = aumento | increase
+arribos = arribo | arrivals
+pasajeros = pasajero | passengers
+instituto = instituto | institute
+fueguino = fueguino | of Tierra del Fuego
+turismo = turismo | tourism
+gasto = gasto | spending
+promedio = promedio | average
+diario = diario | daily
+dólares = dólar | dollars
+por = por | per
+visitante = visitante | visitor
+modo = modo | way (de modo que = so that)
+previstos = previsto | expected
+sola = solo | single
+jornada = jornada | day
+aportarían = aportar | would contribute
+unos = un | about
+economía = economía | economy
+local = local | local
+cifra = cifra | figure
+incluye = incluir | includes
+gastos = gasto | expenses
+tripulación = tripulación | crew
+refleja = reflejar | reflects
+peso = peso | weight / importance
+cruceros = crucero | cruises
+comercio = comercio | trade
+gastronomía = gastronomía | food industry
+hotelería = hotelería | hotel industry
+preservar = preservar | to preserve
+desarrollo = desarrollo | running / progress
+normal = normal | normal
+operaciones = operación | operations
+se = se | itself (se prevén = are planned)
+prevén = prever | plan (se prevén = are planned)
+medidas = medida | measures
+administrativas = administrativo | administrative
+denuncias = denuncia | complaints
+judiciales = judicial | legal / court
+impidan = impedir | prevent / block
+ingreso = ingreso | entry
+dificulten = dificultar | hinder
+circulación = circulación | movement
+mensaje = mensaje | message
+conjunto = conjunto | joint
+sector = sector | sector
+señalaron = señalar | pointed out
+situación = situación | situation
+impacta = impactar | has an impact
+lleno = lleno | full (de lleno = fully)
+dinámica = dinámica | dynamics
+operativa = operativo | operational
+destino = destino | destination
