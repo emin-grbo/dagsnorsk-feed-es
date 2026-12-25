@@ -1,0 +1,231 @@
+id: 2026-12-31-mineria-submarina-deja
+date: 2026-12-31
+source: SciDev.Net | Minería submarina deja sin nutrientes el lecho marino, by Aleida Rueda, 10 December 2026 | https://www.scidev.net/america-latina/news/mineria-submarina-deja-sin-nutrientes-el-lecho-marino/ | CC BY 3.0
+topic: Medio ambiente | Environment
+
+== A2
+title: Una prueba minera de 1982 todavía afecta el fondo del mar
+En 1982, una empresa hizo una prueba minera en el océano Pacífico.
+La zona está entre Hawái y México.
+En el fondo del mar hay piedras con metales importantes.
+Allí viven estrellas de mar, corales y esponjas.
+Su comida llega desde la parte alta del océano.
+Un grupo de científicos estudió la zona muchos años después.
+En el lugar de la prueba, la comida tiene menos grasas esenciales.
+Por eso, la vida se recupera con dificultad.
+El fondo del mar es oscuro y frío, y todavía lo conocemos poco.
+-- glosses
+prueba = prueba | test
+minera = minero | mining
+afecta = afectar | affects
+fondo = fondo | bottom
+mar = mar | sea
+empresa = empresa | company
+hizo = hacer | carried out
+océano = océano | ocean
+pacífico = Pacífico | Pacific
+zona = zona | area
+hawái = Hawái | Hawaii
+méxico = México | Mexico
+piedras = piedra | stones
+metales = metal | metals
+importantes = importante | important
+viven = vivir | live
+estrellas = estrella | stars (estrellas de mar = starfish)
+corales = coral | corals
+esponjas = esponja | sponges
+comida = comida | food
+llega = llegar | arrives
+alta = alto | upper
+grupo = grupo | group
+científicos = científico | scientists
+estudió = estudiar | studied
+lugar = lugar | place
+grasas = grasa | fats
+esenciales = esencial | essential
+por = por | for (por eso = that is why)
+vida = vida | life
+se = se | itself (se recupera = recovers)
+recupera = recuperar | recovers
+dificultad = dificultad | difficulty
+oscuro = oscuro | dark
+frío = frío | cold
+conocemos = conocer | we know
+poco = poco | little
+
+== B1
+title: Una prueba minera de 1982 todavía afecta el alimento del fondo marino
+En 1982, una empresa hizo una prueba minera en el fondo del océano Pacífico, entre Hawái y México.
+Un estudio muestra que, más de cuatro décadas después, los sedimentos de esa zona todavía tienen menos valor nutritivo.
+En esa región hay muchos nódulos, que son formaciones ricas en metales como el níquel, el cobre y el cobalto.
+Ya se sabía que las máquinas reducían la cantidad de alimento cuando sacaban estos nódulos.
+El nuevo estudio revela que también cambia la calidad de ese alimento.
+Los autores midieron las grasas esenciales y encontraron niveles claramente más bajos en las zonas afectadas.
+Por eso, a los animales que comen allí les cuesta más recuperarse.
+Según la autora principal, Rachel Jeffreys, el efecto puede llegar también a áreas vecinas.
+-- glosses
+prueba = prueba | test
+minera = minero | mining
+afecta = afectar | affects
+alimento = alimento | food
+fondo = fondo | bottom (fondo marino = seabed)
+marino = marino | marine
+empresa = empresa | company
+hizo = hacer | carried out
+océano = océano | ocean
+pacífico = Pacífico | Pacific
+hawái = Hawái | Hawaii
+méxico = México | Mexico
+estudio = estudio | study
+muestra = mostrar | shows
+décadas = década | decades
+sedimentos = sedimento | sediments
+zona = zona | area
+valor = valor | value
+nutritivo = nutritivo | nutritional
+región = región | region
+nódulos = nódulo | nodules
+formaciones = formación | formations
+ricas = rico | rich
+metales = metal | metals
+como = como | such as
+níquel = níquel | nickel
+cobre = cobre | copper
+cobalto = cobalto | cobalt
+se = se | one (se sabía = it was known)
+sabía = saber | knew
+máquinas = máquina | machines
+reducían = reducir | reduced
+cantidad = cantidad | amount
+sacaban = sacar | took out
+nuevo = nuevo | new
+revela = revelar | reveals
+cambia = cambiar | changes
+calidad = calidad | quality
+autores = autor | authors
+midieron = medir | measured
+grasas = grasa | fats
+esenciales = esencial | essential
+encontraron = encontrar | found
+niveles = nivel | levels
+claramente = claramente | clearly
+bajos = bajo | low
+zonas = zona | areas
+afectadas = afectado | affected
+por = por | for (por eso = that is why)
+animales = animal | animals
+comen = comer | eat
+les = le | to them
+cuesta = costar | is hard
+recuperarse = recuperar | to recover
+autora = autor | author
+principal = principal | lead
+rachel = Rachel | Rachel
+jeffreys = Jeffreys | Jeffreys
+efecto = efecto | effect
+llegar = llegar | reach
+áreas = área | areas
+vecinas = vecino | neighbouring
+
+== B2
+title: La minería submarina puede empobrecer el fondo marino durante décadas
+Una prueba minera realizada en 1982 en el océano Pacífico alteró la calidad de la materia orgánica de los sedimentos, según un estudio publicado en la revista Elementa.
+La zona de Clarion-Clipperton, situada entre Hawái y México, concentra grandes cantidades de nódulos polimetálicos, ricos en manganeso, níquel, cobre y cobalto.
+Hasta ahora se sabía que la extracción de estos nódulos reduce el carbono orgánico que alimenta a numerosos organismos.
+El nuevo trabajo revela que también afecta la distribución y el valor nutricional de esa materia.
+Los autores analizaron los lípidos, las huellas químicas que dejan los seres vivos, y hallaron niveles significativamente menores en las áreas afectadas.
+Este empobrecimiento limita la recuperación de los organismos que viven allí.
+La autora principal, Rachel Jeffreys, advierte que las alteraciones pueden extenderse a áreas mucho más amplias y durar más de lo esperado.
+Sebastián Rodríguez Leiva, investigador ajeno al estudio, destaca que la industria trabaja con horizontes de algunas décadas, pero la recuperación ecológica puede tardar mucho más.
+-- glosses
+minería = minería | mining
+submarina = submarino | underwater
+empobrecer = empobrecer | impoverish
+fondo = fondo | bottom (fondo marino = seabed)
+marino = marino | marine
+décadas = década | decades
+prueba = prueba | test
+minera = minero | mining
+realizada = realizar | carried out
+océano = océano | ocean
+pacífico = Pacífico | Pacific
+alteró = alterar | altered
+calidad = calidad | quality
+materia = materia | matter
+orgánica = orgánico | organic
+sedimentos = sedimento | sediments
+estudio = estudio | study
+publicado = publicar | published
+revista = revista | journal
+elementa = Elementa | Elementa
+zona = zona | zone
+clarion-clipperton = Clarion-Clipperton | Clarion-Clipperton
+situada = situado | located
+hawái = Hawái | Hawaii
+méxico = México | Mexico
+concentra = concentrar | contains
+grandes = grande | large
+cantidades = cantidad | quantities
+nódulos = nódulo | nodules
+polimetálicos = polimetálico | polymetallic
+ricos = rico | rich
+manganeso = manganeso | manganese
+níquel = níquel | nickel
+cobre = cobre | copper
+cobalto = cobalto | cobalt
+se = se | one (se sabía = it was known)
+sabía = saber | knew
+extracción = extracción | extraction
+reduce = reducir | reduces
+carbono = carbono | carbon
+orgánico = orgánico | organic
+alimenta = alimentar | feeds
+numerosos = numeroso | numerous
+organismos = organismo | organisms
+nuevo = nuevo | new
+trabajo = trabajo | study
+revela = revelar | reveals
+afecta = afectar | affects
+distribución = distribución | distribution
+valor = valor | value
+nutricional = nutricional | nutritional
+autores = autor | authors
+analizaron = analizar | analysed
+lípidos = lípido | lipids
+huellas = huella | traces
+químicas = químico | chemical
+dejan = dejar | leave
+seres = ser | beings (seres vivos = living things)
+vivos = vivo | living
+hallaron = hallar | found
+niveles = nivel | levels
+significativamente = significativamente | significantly
+menores = menor | lower
+áreas = área | areas
+afectadas = afectado | affected
+empobrecimiento = empobrecimiento | impoverishment
+limita = limitar | limits
+recuperación = recuperación | recovery
+viven = vivir | live
+autora = autor | author
+principal = principal | lead
+rachel = Rachel | Rachel
+jeffreys = Jeffreys | Jeffreys
+advierte = advertir | warns
+alteraciones = alteración | alterations
+extenderse = extender | spread
+amplias = amplio | extensive
+durar = durar | last
+lo = lo | the (más de lo esperado = more than expected)
+esperado = esperado | expected
+sebastián = Sebastián | Sebastián
+rodríguez = Rodríguez | Rodríguez
+leiva = Leiva | Leiva
+investigador = investigador | researcher
+ajeno = ajeno | not involved
+destaca = destacar | points out
+industria = industria | industry
+trabaja = trabajar | works
+horizontes = horizonte | time frames
+ecológica = ecológico | ecological
+tardar = tardar | take (time)

@@ -1,0 +1,222 @@
+id: 2026-12-30-los-pediatras-alertan
+date: 2026-12-30
+source: Agencia SINC | Los pediatras alertan sobre el riesgo de atragantamiento en niños en Navidad | https://www.agenciasinc.es/Noticias/los-pediatras-alertan-sobre-el-riesgo-de-atragantamiento-en-ninos-en-navidad | CC BY 4.0
+topic: Salud | Health
+
+== A2
+title: Cuidado con la comida de los niños en Navidad
+En Navidad, las familias comen muchas cosas especiales.
+Pero algunos alimentos son peligrosos para los niños pequeños.
+Se pueden quedar en la garganta, y entonces el niño no puede respirar bien.
+Los pediatras son médicos de niños y dan varios consejos.
+Antes de los cuatro años, los niños no deben comer uvas, aceitunas, palomitas, caramelos ni frutos secos enteros.
+Si un niño tose, hay que dejarlo toser.
+No es bueno darle agua ni pan.
+También hay que tener cuidado con los juguetes y las figuras pequeñas de Navidad.
+-- glosses
+cuidado = cuidado | care (tener cuidado = to be careful)
+comida = comida | food
+niños = niño | children
+navidad = Navidad | Christmas
+familias = familia | families
+comen = comer | eat
+cosas = cosa | things
+especiales = especial | special
+alimentos = alimento | foods
+peligrosos = peligroso | dangerous
+pequeños = pequeño | small
+se = se | themselves (quedarse = to get stuck)
+quedar = quedar | get stuck (quedarse)
+garganta = garganta | throat
+niño = niño | child
+respirar = respirar | breathe
+pediatras = pediatra | paediatricians
+médicos = médico | doctors
+consejos = consejo | tips
+comer = comer | eat
+uvas = uva | grapes
+aceitunas = aceituna | olives
+palomitas = palomita | popcorn
+caramelos = caramelo | sweets
+ni = ni | or
+frutos = fruto | nuts (frutos secos)
+secos = seco | dry (frutos secos = nuts)
+enteros = entero | whole
+tose = toser | coughs
+hay = haber | one must (hay que)
+que = que | to (hay que = one must)
+dejarlo = dejar | let him
+toser = toser | cough
+bueno = bueno | good
+darle = dar | to give him
+agua = agua | water
+pan = pan | bread
+juguetes = juguete | toys
+figuras = figura | figures
+pequeñas = pequeño | small
+
+== B1
+title: Pediatras explican cómo evitar los atragantamientos en Navidad
+Las cenas de Navidad son especiales, pero pueden ser peligrosas para los niños.
+Los pediatras recuerdan que algunos alimentos pueden causar un atragantamiento.
+Hasta los cuatro años, los niños no deben comer frutos secos enteros, uvas, aceitunas, palomitas, caramelos ni trozos de fruta dura o zanahoria cruda.
+Si un niño tose durante un atragantamiento, es mejor dejarlo toser.
+No se recomienda darle agua, porque el problema está en las vías respiratorias.
+Si el objeto se ve en la boca y es accesible, se puede sacar con mucho cuidado.
+Si el niño no puede hablar o tiene mucha dificultad para respirar, es necesario llamar a emergencias; en España, el número es el 112.
+Los pediatras también aconsejan elegir juguetes adecuados para la edad y vigilar las piezas pequeñas.
+-- glosses
+pediatras = pediatra | paediatricians
+explican = explicar | explain
+evitar = evitar | to avoid
+atragantamientos = atragantamiento | choking incidents
+navidad = Navidad | Christmas
+cenas = cena | dinners
+especiales = especial | special
+peligrosas = peligroso | dangerous
+niños = niño | children
+recuerdan = recordar | remind us
+alimentos = alimento | foods
+causar = causar | cause
+atragantamiento = atragantamiento | choking incident
+comer = comer | eat
+frutos = fruto | nuts (frutos secos)
+secos = seco | dry (frutos secos = nuts)
+enteros = entero | whole
+uvas = uva | grapes
+aceitunas = aceituna | olives
+palomitas = palomita | popcorn
+caramelos = caramelo | sweets
+ni = ni | or
+trozos = trozo | pieces
+fruta = fruta | fruit
+dura = duro | hard
+zanahoria = zanahoria | carrot
+cruda = crudo | raw
+niño = niño | child
+tose = toser | coughs
+mejor = mejor | better
+dejarlo = dejar | to let him
+toser = toser | cough
+se = se | is / one (se recomienda = it is recommended)
+recomienda = recomendar | recommended (se recomienda)
+darle = dar | to give him
+agua = agua | water
+problema = problema | problem
+vías = vía | airways (vías respiratorias)
+respiratorias = respiratorio | respiratory (vías respiratorias = airways)
+objeto = objeto | object
+ve = ver | seen (se ve = is visible)
+boca = boca | mouth
+accesible = accesible | within reach
+sacar = sacar | take out
+cuidado = cuidado | care
+hablar = hablar | speak
+dificultad = dificultad | difficulty
+respirar = respirar | to breathe
+necesario = necesario | necessary
+llamar = llamar | to call
+emergencias = emergencia | emergency services
+españa = España | Spain
+número = número | number
+aconsejan = aconsejar | advise
+elegir = elegir | choosing
+juguetes = juguete | toys
+adecuados = adecuado | suitable
+edad = edad | age
+vigilar = vigilar | watching out for
+piezas = pieza | parts
+pequeñas = pequeño | small
+
+== B2
+title: Los pediatras alertan sobre el riesgo de atragantamiento infantil en Navidad
+Las cenas especiales forman parte de la tradición navideña, pero algunos platos comunes entrañan riesgos para los niños pequeños.
+Pedro Gorrotxategi, vicepresidente de la Asociación Española de Pediatras de Atención Primaria, aconseja evitar los trozos grandes de carne, las uvas y los frutos secos.
+Al menos hasta los cuatro años, los niños tampoco deben comer aceitunas, palomitas, caramelos ni trozos de zanahoria cruda.
+Si el niño tose, los especialistas recomiendan dejarlo toser y no darle agua ni miga de pan, ya que la obstrucción está en la vía aérea.
+Cuando el objeto no se puede extraer de la boca, aconsejan dar hasta cinco golpes fuertes en la parte alta de la espalda, entre los omóplatos.
+Si el niño no expulsa nada, se deben realizar cinco compresiones, torácicas en los menores de un año y abdominales en los mayores de esa edad.
+Si el pequeño tiene mucha dificultad para respirar o no puede hablar, se recomienda llamar a emergencias, el 112 en España.
+-- glosses
+pediatras = pediatra | paediatricians
+alertan = alertar | warn
+riesgo = riesgo | risk
+atragantamiento = atragantamiento | choking
+infantil = infantil | child / in children
+navidad = Navidad | Christmas
+cenas = cena | dinners
+especiales = especial | special
+forman = formar | form (formar parte de = to be part of)
+tradición = tradición | tradition
+navideña = navideño | Christmas
+platos = plato | dishes
+comunes = común | common
+entrañan = entrañar | involve
+riesgos = riesgo | risks
+niños = niño | children
+pequeños = pequeño | small
+pedro = Pedro | Pedro
+gorrotxategi = Gorrotxategi | Gorrotxategi
+vicepresidente = vicepresidente | vice-president
+asociación = asociación | association
+española = español | Spanish
+atención = atención | care (atención primaria = primary care)
+primaria = primario | primary
+aconseja = aconsejar | advises
+evitar = evitar | avoiding
+trozos = trozo | pieces
+grandes = grande | large
+carne = carne | meat
+uvas = uva | grapes
+frutos = fruto | nuts (frutos secos)
+secos = seco | dry (frutos secos = nuts)
+al = a | at (al menos = at least)
+menos = menos | least (al menos = at least)
+comer = comer | eat
+aceitunas = aceituna | olives
+palomitas = palomita | popcorn
+caramelos = caramelo | sweets
+ni = ni | or
+zanahoria = zanahoria | carrot
+cruda = crudo | raw
+niño = niño | child
+tose = toser | coughs
+especialistas = especialista | specialists
+recomiendan = recomendar | recommend
+dejarlo = dejar | letting him
+toser = toser | cough
+darle = dar | giving him
+agua = agua | water
+miga = miga | soft part (miga de pan = soft inside of bread)
+pan = pan | bread
+ya = ya | since (ya que)
+obstrucción = obstrucción | blockage
+vía = vía | tract (vía aérea = airway)
+aérea = aéreo | air (vía aérea = airway)
+objeto = objeto | object
+se = se | is / are (se recomienda = it is recommended)
+extraer = extraer | remove
+boca = boca | mouth
+aconsejan = aconsejar | they advise
+golpes = golpe | blows
+fuertes = fuerte | firm
+alta = alto | upper
+espalda = espalda | back
+omóplatos = omóplato | shoulder blades
+expulsa = expulsar | expels
+nada = nada | anything
+realizar = realizar | carry out
+compresiones = compresión | compressions
+torácicas = torácico | chest
+menores = menor | those younger
+abdominales = abdominal | abdominal
+mayores = mayor | those older
+edad = edad | age
+pequeño = pequeño | little one
+dificultad = dificultad | difficulty
+respirar = respirar | to breathe
+hablar = hablar | speak
+recomienda = recomendar | recommended (se recomienda)
+llamar = llamar | to call
+emergencias = emergencia | emergency services
+españa = España | Spain

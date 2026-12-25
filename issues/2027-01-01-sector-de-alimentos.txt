@@ -1,0 +1,213 @@
+id: 2027-01-01-sector-de-alimentos
+date: 2027-01-01
+source: Global Voices | Sector de alimentos ultraprocesados recurre al juzgado para retrasar políticas de salud pública en Brasil, by Fernanda Canofre | https://es.globalvoices.org/2026/12/23/sector-de-alimentos-ultraprocesados-recurre-al-juzgado-para-retrasar-politicas-de-salud-publica-en-brasil/ | CC BY 3.0
+topic: Salud | Health
+
+== A2
+title: Las empresas de alimentos ganan tiempo en los tribunales
+Muchas empresas venden comida y bebidas con mucho azúcar, sal y grasa.
+En 2010, Brasil aprobó una norma para los anuncios de estos productos.
+Según la norma, los anuncios deben explicar los riesgos de comer y beber demasiado.
+Pero grupos de empresas fueron a los tribunales contra la norma.
+Pasaron 16 años y la norma nunca se aplicó.
+Unos periodistas encontraron 239 casos así en seis países.
+Las empresas perdieron la mayoría de los casos terminados, pero ganaron tiempo.
+Los juicios son largos y caros.
+-- glosses
+empresas = empresa | companies
+alimentos = alimento | food
+ganan = ganar | gain
+tiempo = tiempo | time
+tribunales = tribunal | courts
+venden = vender | sell
+comida = comida | food
+bebidas = bebida | drinks
+mucho = mucho | a lot of
+azúcar = azúcar | sugar
+sal = sal | salt
+grasa = grasa | fat
+brasil = Brasil | Brazil
+aprobó = aprobar | approved
+norma = norma | rule
+anuncios = anuncio | advertisements
+productos = producto | products
+explicar = explicar | explain
+riesgos = riesgo | risks
+comer = comer | eating
+beber = beber | drinking
+demasiado = demasiado | too much
+grupos = grupo | groups
+fueron = ir | went
+pasaron = pasar | went by
+se = se | itself (se aplicó = was applied)
+aplicó = aplicar | applied
+periodistas = periodista | journalists
+encontraron = encontrar | found
+casos = caso | cases
+perdieron = perder | lost
+mayoría = mayoría | majority
+terminados = terminado | finished
+ganaron = ganar | gained
+juicios = juicio | court cases
+largos = largo | long
+caros = caro | expensive
+
+== B1
+title: Las empresas de alimentos usan los tribunales para frenar normas de salud
+Las grandes empresas de alimentos van a los tribunales para frenar políticas de alimentación saludable.
+Una investigación internacional encontró 239 casos en seis países entre 2010 y 2025.
+En Brasil, una norma de 2010 exigía advertencias en los anuncios de productos con mucho azúcar, grasa o sodio.
+Varias asociaciones del sector fueron a los tribunales, y 16 años después la norma todavía no se aplicaba.
+Las empresas no siempre necesitan ganar, porque un juicio largo puede detener una política durante años.
+Aunque perdieron la mayoría de los casos terminados, el retraso tiene consecuencias.
+Algunos gobiernos pueden evitar nuevas medidas porque temen juicios largos y caros.
+Según el director de la Organización Mundial de la Salud, los gobiernos que defienden sus políticas ganan más de lo que pierden.
+-- glosses
+empresas = empresa | companies
+alimentos = alimento | food
+usan = usar | use
+tribunales = tribunal | courts
+frenar = frenar | to hold back
+normas = norma | rules
+salud = salud | health
+grandes = grande | big
+políticas = política | policies
+alimentación = alimentación | diet
+saludable = saludable | healthy
+investigación = investigación | investigation
+internacional = internacional | international
+encontró = encontrar | found
+casos = caso | cases
+brasil = Brasil | Brazil
+norma = norma | rule
+exigía = exigir | required
+advertencias = advertencia | warnings
+anuncios = anuncio | advertisements
+productos = producto | products
+mucho = mucho | a lot of
+azúcar = azúcar | sugar
+grasa = grasa | fat
+sodio = sodio | sodium
+asociaciones = asociación | associations
+sector = sector | industry
+fueron = ir | went
+se = se | itself (se aplicaba = was applied)
+aplicaba = aplicar | applied
+necesitan = necesitar | need
+ganar = ganar | to win
+juicio = juicio | court case
+largo = largo | long
+detener = detener | stop
+política = política | policy
+perdieron = perder | they lost
+mayoría = mayoría | majority
+terminados = terminado | finished
+retraso = retraso | delay
+consecuencias = consecuencia | consequences
+gobiernos = gobierno | governments
+evitar = evitar | avoid
+nuevas = nuevo | new
+medidas = medida | measures
+temen = temer | they fear
+juicios = juicio | court cases
+largos = largo | long
+caros = caro | expensive
+director = director | director
+organización = organización | organization
+mundial = mundial | world
+defienden = defender | defend
+ganan = ganar | win
+lo = lo | what (más de lo que = more than)
+pierden = perder | they lose
+
+== B2
+title: La industria de ultraprocesados recurre a los tribunales para ganar tiempo
+Los mayores fabricantes de alimentos y bebidas, junto con sus asociaciones comerciales, han recurrido a los tribunales para retrasar, debilitar o evitar políticas de alimentación saludable.
+Una investigación periodística internacional identificó 239 demandas de este tipo en seis países entre 2010 y 2025, 193 de ellas en México.
+Entre las medidas impugnadas figuran las etiquetas nutricionales, los impuestos a las bebidas azucaradas y las restricciones a la publicidad dirigida a los niños.
+Un caso emblemático es una resolución brasileña de 2010 que exigía advertencias en los anuncios de productos altos en azúcar, sodio y grasa.
+Después de 16 años, la norma todavía no había entrado en vigor.
+Aunque la mayoría de los casos concluidos se resolvió en contra de las empresas, la demora puede disuadir a los gobiernos con pocos recursos de adoptar nuevas medidas.
+Tedros Adhanom Ghebreyesus, director general de la Organización Mundial de la Salud, señaló que los gobiernos que mantienen sus políticas ganan más de lo que pierden.
+-- glosses
+industria = industria | industry
+ultraprocesados = ultraprocesado | ultra-processed foods
+recurre = recurrir | turns
+tribunales = tribunal | courts
+ganar = ganar | to gain
+tiempo = tiempo | time
+retrasar = retrasar | to delay
+políticas = política | policies
+salud = salud | health
+mayores = mayor | biggest
+fabricantes = fabricante | manufacturers
+alimentos = alimento | food
+bebidas = bebida | drinks
+junto = junto | together (junto con = along with)
+asociaciones = asociación | associations
+comerciales = comercial | trade
+recurrido = recurrir | turned
+debilitar = debilitar | weaken
+evitar = evitar | prevent
+alimentación = alimentación | diet
+saludable = saludable | healthy
+investigación = investigación | investigation
+periodística = periodístico | journalistic
+internacional = internacional | international
+identificó = identificar | identified
+demandas = demanda | lawsuits
+tipo = tipo | kind
+ellas = ellas | them
+méxico = México | Mexico
+medidas = medida | measures
+impugnadas = impugnado | challenged
+figuran = figurar | are included
+etiquetas = etiqueta | labels
+nutricionales = nutricional | nutritional
+impuestos = impuesto | taxes
+azucaradas = azucarado | sugary
+restricciones = restricción | restrictions
+publicidad = publicidad | advertising
+dirigida = dirigido | aimed
+niños = niño | children
+caso = caso | case
+emblemático = emblemático | emblematic
+resolución = resolución | resolution
+brasileña = brasileño | Brazilian
+exigía = exigir | required
+advertencias = advertencia | warnings
+anuncios = anuncio | advertisements
+productos = producto | products
+altos = alto | high
+azúcar = azúcar | sugar
+sodio = sodio | sodium
+grasa = grasa | fat
+norma = norma | rule
+había = haber | had
+entrado = entrar | entered
+vigor = vigor | force (entrar en vigor = to take effect)
+mayoría = mayoría | majority
+casos = caso | cases
+concluidos = concluido | concluded
+se = se | itself (se resolvió = was decided)
+resolvió = resolver | decided
+contra = contra | against (en contra de)
+empresas = empresa | companies
+demora = demora | delay
+disuadir = disuadir | deter
+gobiernos = gobierno | governments
+recursos = recurso | resources
+adoptar = adoptar | adopting
+nuevas = nuevo | new
+tedros = Tedros | Tedros
+adhanom = Adhanom | Adhanom
+ghebreyesus = Ghebreyesus | Ghebreyesus
+director = director | director
+general = general | general
+organización = organización | organization
+mundial = mundial | world
+señaló = señalar | pointed out
+mantienen = mantener | maintain
+ganan = ganar | win
+lo = lo | what (más de lo que = more than)
+pierden = perder | they lose
