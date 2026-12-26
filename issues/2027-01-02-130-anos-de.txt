@@ -1,0 +1,220 @@
+id: 2027-01-02-130-anos-de
+date: 2027-01-02
+source: Argentina.gob.ar | 130 años de la creación del Museo Nacional de Bellas Artes | https://www.argentina.gob.ar/noticias/130-anos-de-la-creacion-del-museo-nacional-de-bellas-artes | CC BY 4.0
+topic: Arte | Art
+
+== A2
+title: Un gran museo argentino cumple 130 años
+El Museo Nacional de Bellas Artes está en Buenos Aires.
+Abrió sus puertas en la Navidad de 1896.
+Su primer director fue el pintor Eduardo Schiaffino.
+El museo empezó con 163 obras.
+Ahora tiene más de 14.000 pinturas, dibujos, fotos y otros objetos.
+Hay obras de artistas argentinos y también de pintores famosos de otros países, como Goya, Van Gogh y Picasso.
+El museo cambió de edificio dos veces.
+Desde 1933 está en un edificio antiguo de Recoleta.
+Miles de personas de América Latina visitan el museo.
+-- glosses
+gran = grande | great
+museo = museo | museum
+argentino = argentino | Argentine
+cumple = cumplir | turns (cumplir años = to turn an age)
+nacional = nacional | national
+bellas = bello | fine (Bellas Artes = Fine Arts)
+artes = arte | arts
+buenos = Buenos | Buenos (Buenos Aires)
+aires = Aires | Aires (Buenos Aires)
+abrió = abrir | it opened
+puertas = puerta | doors
+navidad = Navidad | Christmas
+director = director | director
+pintor = pintor | painter
+eduardo = Eduardo | Eduardo
+schiaffino = Schiaffino | Schiaffino
+empezó = empezar | started
+obras = obra | works
+pinturas = pintura | paintings
+dibujos = dibujo | drawings
+fotos = foto | photos
+objetos = objeto | objects
+artistas = artista | artists
+argentinos = argentino | Argentine
+pintores = pintor | painters
+famosos = famoso | famous
+goya = Goya | Goya
+van = Van | Van (Van Gogh)
+gogh = Gogh | Gogh (Van Gogh)
+picasso = Picasso | Picasso
+cambió = cambiar | changed
+edificio = edificio | building
+antiguo = antiguo | old
+recoleta = Recoleta | Recoleta
+miles = mil | thousands
+américa = América | America
+latina = latino | Latin
+visitan = visitar | visit
+
+== B1
+title: El Museo Nacional de Bellas Artes de Argentina cumple 130 años
+En julio de 1895, el presidente José Evaristo Uriburu firmó el decreto que creó el Museo Nacional de Bellas Artes.
+El museo abrió al público en la Navidad de 1896, en un edificio de la calle Florida, en Buenos Aires.
+Muchas obras del Estado estaban guardadas en distintas oficinas y corrían el riesgo de dañarse.
+Por eso era necesario tener un lugar para cuidarlas y mostrarlas.
+El primer director, el pintor Eduardo Schiaffino, defendía la idea de un arte nacional.
+La colección empezó con 163 obras y ahora tiene más de 14.000.
+Aunque hay cuadros de artistas como Goya, Monet y Picasso, el arte argentino ocupa gran parte de las salas.
+Después de dos mudanzas, el museo está desde 1933 en un edificio antiguo de Recoleta.
+-- glosses
+museo = museo | museum
+nacional = nacional | national
+bellas = bello | fine (Bellas Artes = Fine Arts)
+artes = arte | arts
+argentina = Argentina | Argentina
+cumple = cumplir | turns (cumplir años = to turn an age)
+julio = julio | July
+presidente = presidente | president
+josé = José | José
+evaristo = Evaristo | Evaristo
+uriburu = Uriburu | Uriburu
+firmó = firmar | signed
+decreto = decreto | decree
+creó = crear | created
+abrió = abrir | opened
+público = público | public
+navidad = Navidad | Christmas
+edificio = edificio | building
+calle = calle | street
+florida = Florida | Florida
+buenos = Buenos | Buenos (Buenos Aires)
+aires = Aires | Aires (Buenos Aires)
+obras = obra | works
+estado = estado | state
+guardadas = guardar | kept
+distintas = distinto | different
+oficinas = oficina | offices
+corrían = correr | ran (correr el riesgo = to run the risk)
+riesgo = riesgo | risk
+dañarse = dañar | being damaged
+por = por | for (por eso = that is why)
+necesario = necesario | necessary
+lugar = lugar | place
+cuidarlas = cuidar | to look after them
+mostrarlas = mostrar | to show them
+director = director | director
+pintor = pintor | painter
+eduardo = Eduardo | Eduardo
+schiaffino = Schiaffino | Schiaffino
+defendía = defender | defended
+idea = idea | idea
+arte = arte | art
+colección = colección | collection
+empezó = empezar | started
+cuadros = cuadro | paintings
+artistas = artista | artists
+goya = Goya | Goya
+monet = Monet | Monet
+picasso = Picasso | Picasso
+argentino = argentino | Argentine
+ocupa = ocupar | takes up
+gran = grande | large
+salas = sala | rooms
+mudanzas = mudanza | moves
+antiguo = antiguo | old
+recoleta = Recoleta | Recoleta
+
+== B2
+title: El Museo Nacional de Bellas Artes de Argentina celebra 130 años de historia
+El Museo Nacional de Bellas Artes, considerado la institución artística más importante de Argentina, abrió sus puertas en la Navidad de 1896.
+Había nacido por decreto el 16 de julio de 1895, cuando numerosas obras del Estado estaban repartidas en distintas oficinas públicas y corrían el riesgo de deteriorarse.
+Su primer director, el pintor y crítico Eduardo Schiaffino, defendía la formación de un arte propio y nacional.
+La colección, que comenzó con 163 obras, supera actualmente las 14.000 piezas.
+Reúne trabajos de maestros internacionales como Goya, Monet, Van Gogh y Picasso, junto con un vasto panorama del arte argentino.
+Tras ocupar dos sedes anteriores, el museo se trasladó en 1933 a la antigua Casa de Bombas de Recoleta, remodelada por el arquitecto Alejandro Bustillo.
+En 2004 inauguró además una sede en la ciudad de Neuquén.
+Para su director, Andrés Duprat, concebir el primer museo de arte del país fue "una tarea que combinó audacia, visión política y una mirada profundamente arraigada en el presente".
+-- glosses
+museo = museo | museum
+nacional = nacional | national
+bellas = bello | fine (Bellas Artes = Fine Arts)
+artes = arte | arts
+argentina = Argentina | Argentina
+celebra = celebrar | celebrates
+historia = historia | history
+considerado = considerar | considered
+institución = institución | institution
+artística = artístico | artistic
+más = más | most
+importante = importante | important
+abrió = abrir | opened
+puertas = puerta | doors
+navidad = Navidad | Christmas
+había = haber | it had
+nacido = nacer | been born
+decreto = decreto | decree
+julio = julio | July
+numerosas = numeroso | numerous
+obras = obra | works
+estado = estado | state
+repartidas = repartir | spread out
+distintas = distinto | different
+oficinas = oficina | offices
+públicas = público | public
+corrían = correr | ran (correr el riesgo = to run the risk)
+riesgo = riesgo | risk
+deteriorarse = deteriorar | deteriorating
+director = director | director
+pintor = pintor | painter
+crítico = crítico | critic
+eduardo = Eduardo | Eduardo
+schiaffino = Schiaffino | Schiaffino
+defendía = defender | advocated
+formación = formación | formation
+arte = arte | art
+propio = propio | of its own
+colección = colección | collection
+comenzó = comenzar | began
+supera = superar | exceeds
+actualmente = actualmente | currently
+piezas = pieza | pieces
+reúne = reunir | it brings together
+trabajos = trabajo | works
+maestros = maestro | masters
+internacionales = internacional | international
+goya = Goya | Goya
+monet = Monet | Monet
+van = Van | Van (Van Gogh)
+gogh = Gogh | Gogh (Van Gogh)
+picasso = Picasso | Picasso
+junto = junto | together (junto con = along with)
+vasto = vasto | vast
+panorama = panorama | panorama
+argentino = argentino | Argentine
+ocupar = ocupar | occupying
+sedes = sede | premises
+anteriores = anterior | previous
+se = se | itself (se trasladó = moved)
+trasladó = trasladar | moved
+antigua = antiguo | former
+casa = casa | house
+bombas = bomba | pumps
+recoleta = Recoleta | Recoleta
+remodelada = remodelar | remodelled
+arquitecto = arquitecto | architect
+alejandro = Alejandro | Alejandro
+bustillo = Bustillo | Bustillo
+inauguró = inaugurar | it opened
+sede = sede | branch
+ciudad = ciudad | city
+neuquén = Neuquén | Neuquén
+andrés = Andrés | Andrés
+duprat = Duprat | Duprat
+concebir = concebir | conceiving
+tarea = tarea | task
+combinó = combinar | combined
+audacia = audacia | boldness
+visión = visión | vision
+política = político | political
+mirada = mirada | outlook
+profundamente = profundamente | deeply
+arraigada = arraigado | rooted
+presente = presente | present
