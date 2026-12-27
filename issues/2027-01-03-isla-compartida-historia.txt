@@ -1,0 +1,204 @@
+id: 2027-01-03-isla-compartida-historia
+date: 2027-01-03
+source: Global Voices | Isla compartida, historia compleja: Cómo coexisten Haití y República Dominicana, by Emma Lewis | https://es.globalvoices.org/2026/12/26/isla-compartida-historia-compleja-como-coexisten-haiti-y-republica-dominicana/ | CC BY 3.0
+topic: Historia | History
+
+== A2
+title: Una isla, dos países y una historia difícil
+Haití y República Dominicana comparten una isla.
+La relación entre los dos países es complicada.
+El 1 de octubre de 2026, sus equipos jugaron un partido de fútbol en Santo Domingo.
+Haití ganó 4 a 1.
+Muchos haitianos fueron al estadio.
+Antes del partido, los aficionados abrieron una puerta y hubo problemas.
+Después, el Gobierno dominicano prohibió a la selección de Haití jugar en el país.
+Las tensiones son muy antiguas.
+Haití empezó a gobernar toda la isla en 1822.
+En 1844, los dominicanos declararon su independencia.
+-- glosses
+isla = isla | island
+historia = historia | history
+difícil = difícil | difficult
+haití = Haití | Haiti
+república = república | republic (República Dominicana = Dominican Republic)
+dominicana = dominicano | Dominican
+comparten = compartir | share
+relación = relación | relationship
+complicada = complicado | complicated
+octubre = octubre | October
+equipos = equipo | teams
+jugaron = jugar | played
+partido = partido | match
+fútbol = fútbol | soccer
+santo = Santo | Santo (Santo Domingo)
+domingo = Domingo | Domingo (Santo Domingo)
+ganó = ganar | won
+haitianos = haitiano | Haitians
+fueron = ir | went
+estadio = estadio | stadium
+aficionados = aficionado | fans
+abrieron = abrir | opened
+puerta = puerta | gate
+hubo = haber | there were
+problemas = problema | problems
+gobierno = gobierno | government
+dominicano = dominicano | Dominican
+prohibió = prohibir | banned
+selección = selección | national team
+jugar = jugar | from playing
+tensiones = tensión | tensions
+antiguas = antiguo | old
+empezó = empezar | began
+gobernar = gobernar | to govern
+dominicanos = dominicano | Dominicans
+declararon = declarar | declared
+independencia = independencia | independence
+
+== B1
+title: Haití y República Dominicana: una isla con una historia compleja
+Haití y República Dominicana comparten una isla, pero su relación es complicada.
+El 1 de octubre de 2026, sus selecciones jugaron un partido de fútbol en Santo Domingo.
+La mayoría de los aficionados eran haitianos, y su equipo ganó 4 a 1.
+Cuando el partido iba a empezar, los aficionados abrieron una puerta del estadio, donde faltaba personal de seguridad.
+El Gobierno dominicano anunció que la selección haitiana no podría jugar en las instalaciones deportivas del país.
+Las tensiones entre los dos países tienen una larga historia.
+En 1822, la isla se unificó bajo el gobierno del presidente haitiano Jean-Pierre Boyer.
+En Haití hablan de una unificación, mientras que muchos dominicanos hablan de una ocupación.
+En 1844, los dominicanos declararon su independencia.
+-- glosses
+haití = Haití | Haiti
+república = república | republic (República Dominicana = Dominican Republic)
+dominicana = dominicano | Dominican
+isla = isla | island
+historia = historia | history
+compleja = complejo | complex
+comparten = compartir | share
+relación = relación | relationship
+complicada = complicado | complicated
+octubre = octubre | October
+selecciones = selección | national teams
+jugaron = jugar | played
+partido = partido | match
+fútbol = fútbol | soccer
+santo = Santo | Santo (Santo Domingo)
+domingo = Domingo | Domingo (Santo Domingo)
+mayoría = mayoría | majority
+aficionados = aficionado | fans
+haitianos = haitiano | Haitian
+equipo = equipo | team
+ganó = ganar | won
+empezar = empezar | to start
+abrieron = abrir | opened
+puerta = puerta | gate
+estadio = estadio | stadium
+faltaba = faltar | was lacking
+personal = personal | staff
+seguridad = seguridad | security
+gobierno = gobierno | government
+dominicano = dominicano | Dominican
+anunció = anunciar | announced
+selección = selección | national team
+haitiana = haitiano | Haitian
+podría = poder | would be able to
+jugar = jugar | to play
+instalaciones = instalación | facilities
+deportivas = deportivo | sports
+tensiones = tensión | tensions
+larga = largo | long
+se = se | itself (se unificó = was unified)
+unificó = unificar | unified
+presidente = presidente | president
+haitiano = haitiano | Haitian
+jean-pierre = Jean-Pierre | Jean-Pierre
+boyer = Boyer | Boyer
+hablan = hablar | speak
+unificación = unificación | unification
+dominicanos = dominicano | Dominicans
+ocupación = ocupación | occupation
+declararon = declarar | declared
+independencia = independencia | independence
+
+== B2
+title: Haití y República Dominicana, una relación marcada por siglos de tensiones
+Aunque comparten la misma isla, Haití y República Dominicana mantienen una relación compleja en la que resurgen tensiones de vez en cuando.
+El 1 de octubre de 2026, la selección haitiana de fútbol venció por 4 a 1 a la dominicana en Santo Domingo, ante muchos aficionados haitianos.
+Tras la apertura forzada de una puerta del estadio, el ministro de Deportes, Kelvin Cruz, anunció que Haití no podría jugar en ninguna instalación deportiva del país.
+También causó indignación el delantero Wilson Isidor, quien gritó a los aficionados que La Española es Haití.
+Sin embargo, las raíces de la desconfianza son mucho más antiguas.
+En 1822, toda la isla quedó bajo el mando del presidente haitiano Jean-Pierre Boyer, un episodio que en Haití se considera una unificación y, del lado dominicano, una invasión.
+La independencia dominicana se declaró el 27 de febrero de 1844.
+Casi un siglo después, en 1937, el dictador Rafael Leónidas Trujillo inició una matanza de haitianos en las zonas fronterizas.
+-- glosses
+haití = Haití | Haiti
+república = república | republic (República Dominicana = Dominican Republic)
+dominicana = dominicano | Dominican
+relación = relación | relationship
+marcada = marcado | marked
+siglos = siglo | centuries
+tensiones = tensión | tensions
+comparten = compartir | they share
+isla = isla | island
+mantienen = mantener | maintain
+compleja = complejo | complex
+resurgen = resurgir | resurface
+vez = vez | time (de vez en cuando = from time to time)
+octubre = octubre | October
+selección = selección | national team
+haitiana = haitiano | Haitian
+fútbol = fútbol | soccer
+venció = vencer | beat
+santo = Santo | Santo (Santo Domingo)
+domingo = Domingo | Domingo (Santo Domingo)
+ante = ante | in front of
+aficionados = aficionado | fans
+haitianos = haitiano | Haitian / Haitians
+apertura = apertura | opening
+forzada = forzado | forced
+puerta = puerta | gate
+estadio = estadio | stadium
+ministro = ministro | minister
+deportes = deporte | sports
+kelvin = Kelvin | Kelvin
+cruz = Cruz | Cruz
+anunció = anunciar | announced
+podría = poder | would be able to
+jugar = jugar | to play
+ninguna = ninguno | any
+instalación = instalación | facility
+deportiva = deportivo | sports
+causó = causar | caused
+indignación = indignación | outrage
+delantero = delantero | forward
+wilson = Wilson | Wilson
+isidor = Isidor | Isidor
+gritó = gritar | shouted
+española = Española | Hispaniola (La Española)
+embargo = embargo | however (sin embargo)
+raíces = raíz | roots
+desconfianza = desconfianza | distrust
+antiguas = antiguo | old
+quedó = quedar | came to be
+mando = mando | command
+presidente = presidente | president
+haitiano = haitiano | Haitian
+jean-pierre = Jean-Pierre | Jean-Pierre
+boyer = Boyer | Boyer
+episodio = episodio | episode
+se = se | itself (se considera = is considered)
+considera = considerar | considers
+unificación = unificación | unification
+lado = lado | side
+dominicano = dominicano | Dominican
+invasión = invasión | invasion
+independencia = independencia | independence
+declaró = declarar | declared
+febrero = febrero | February
+siglo = siglo | century
+dictador = dictador | dictator
+rafael = Rafael | Rafael
+leónidas = Leónidas | Leónidas
+trujillo = Trujillo | Trujillo
+inició = iniciar | began
+matanza = matanza | massacre
+zonas = zona | areas
+fronterizas = fronterizo | border
