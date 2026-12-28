@@ -1,0 +1,211 @@
+id: 2027-01-04-no-arranques-musgo
+date: 2027-01-04
+source: Agencia SINC | No arranques musgo para tu belén: podría guardar ADN de tejones, sapos y aves | https://www.agenciasinc.es/Noticias/no-arranques-musgo-para-tu-belen-podria-guardar-adn-de-tejones-sapos-y-aves | CC BY 4.0
+topic: Naturaleza | Nature
+
+== A2
+title: El musgo guarda el ADN de los animales
+El musgo es una planta y crece muy despacio.
+Vive sobre el suelo, las rocas y los árboles.
+Los animales dejan pelos y piel en la naturaleza.
+El musgo guarda el ADN de esos restos.
+Un equipo de la Universidad de Copenhague frotó musgo con hisopos en Dinamarca.
+Encontró ADN de 13 especies de aves y 11 de mamíferos.
+En España, algunas personas arrancan musgo para el pesebre de Navidad.
+Pero una piedra puede tardar más de 15 años en recuperar su musgo.
+-- glosses
+musgo = musgo | moss
+guarda = guardar | keeps
+adn = ADN | DNA
+animales = animal | animals
+planta = planta | plant
+crece = crecer | grows
+despacio = despacio | slowly
+vive = vivir | it lives
+suelo = suelo | ground
+rocas = roca | rocks
+árboles = árbol | trees
+dejan = dejar | leave
+pelos = pelo | hairs
+piel = piel | skin
+naturaleza = naturaleza | nature
+restos = resto | remains / traces
+equipo = equipo | team
+universidad = universidad | university
+copenhague = Copenhague | Copenhagen
+frotó = frotar | rubbed
+hisopos = hisopo | cotton swabs
+dinamarca = Dinamarca | Denmark
+encontró = encontrar | it found
+especies = especie | species
+aves = ave | birds
+mamíferos = mamífero | mammals
+españa = España | Spain
+arrancan = arrancar | pull up
+pesebre = pesebre | nativity scene
+navidad = Navidad | Christmas
+piedra = piedra | stone
+tardar = tardar | take (time)
+recuperar = recuperar | getting back
+
+== B1
+title: El musgo guarda ADN de los animales del bosque
+El musgo crece despacio sobre suelos, rocas y troncos, y retiene lo que hay a su alrededor.
+Entre sus hojas se acumula el ADN que los animales dejan en forma de pelos, heces o piel.
+Un equipo de la Universidad de Copenhague frotó musgo con hisopos en una reserva danesa.
+Así identificó 26 especies de vertebrados, entre ellas 13 aves y 11 mamíferos.
+El método apenas daña la planta, aunque el musgo solo captó una pequeña parte de las especies conocidas de cada zona.
+Según el experto Francisco Lara, quienes arrancan musgo para el pesebre de Navidad también destruyen la vida que hay en él.
+Una piedra puede tardar más de 15 años en recuperar su capa de musgo.
+En regiones como Madrid está prohibido arrancarlo.
+-- glosses
+musgo = musgo | moss
+guarda = guardar | keeps
+adn = ADN | DNA
+animales = animal | animals
+bosque = bosque | forest
+crece = crecer | grows
+despacio = despacio | slowly
+suelos = suelo | soils
+rocas = roca | rocks
+troncos = tronco | tree trunks
+retiene = retener | holds
+alrededor = alrededor | surroundings (a su alrededor = around it)
+hojas = hoja | leaves
+se = se | itself (se acumula = builds up)
+acumula = acumular | builds up
+dejan = dejar | leave
+forma = forma | form
+pelos = pelo | hairs
+heces = heces | droppings
+piel = piel | skin
+equipo = equipo | team
+universidad = universidad | university
+copenhague = Copenhague | Copenhagen
+frotó = frotar | rubbed
+hisopos = hisopo | cotton swabs
+reserva = reserva | nature reserve
+danesa = danés | Danish
+identificó = identificar | it identified
+especies = especie | species
+vertebrados = vertebrado | vertebrates
+ellas = ellas | them
+aves = ave | birds
+mamíferos = mamífero | mammals
+método = método | method
+apenas = apenas | hardly
+daña = dañar | damages
+planta = planta | plant
+captó = captar | picked up
+pequeña = pequeño | small
+conocidas = conocido | known
+zona = zona | area
+experto = experto | expert
+francisco = Francisco | Francisco
+lara = Lara | Lara
+quienes = quien | those who
+arrancan = arrancar | pull up
+pesebre = pesebre | nativity scene
+navidad = Navidad | Christmas
+destruyen = destruir | destroy
+vida = vida | life
+él = él | it
+piedra = piedra | stone
+tardar = tardar | take (time)
+recuperar = recuperar | getting back
+capa = capa | layer
+regiones = región | regions
+madrid = Madrid | Madrid
+prohibido = prohibido | forbidden
+arrancarlo = arrancar | to pull it up
+
+== B2
+title: El musgo, una esponja natural que acumula ADN de animales y plantas
+El musgo retiene entre sus hojas ADN ambiental, es decir, los fragmentos de material genético que dejan animales, plantas y microbios.
+Un equipo de la Universidad de Copenhague demostró en la revista Molecular Ecology Resources que basta con frotarlo con un hisopo para detectar desde tejones y bisontes hasta sapos y aves.
+En la reserva danesa de Lille Vildmose se identificaron 26 especies de vertebrados, además de decenas de géneros de invertebrados y plantas.
+La técnica, sin embargo, todavía debe perfeccionarse: el musgo solo captó una pequeña parte de las especies conocidas de cada zona.
+Según el briólogo Francisco Lara, de la Universidad Autónoma de Madrid, arrancar musgo para el pesebre navideño destruye toda la variedad de vida que habita en él.
+También existe el riesgo de llevarse especies amenazadas, ya que resulta difícil distinguir unas de otras.
+Una piedra puede tardar más de 15 años en recuperar su capa de musgo, y en comunidades como Madrid hay multas de hasta 2000 euros por arrancarlo.
+-- glosses
+musgo = musgo | moss
+esponja = esponja | sponge
+natural = natural | natural
+acumula = acumular | accumulates
+adn = ADN | DNA
+animales = animal | animals
+plantas = planta | plants
+retiene = retener | retains
+hojas = hoja | leaves
+ambiental = ambiental | environmental
+decir = decir | say (es decir = that is)
+fragmentos = fragmento | fragments
+material = material | material
+genético = genético | genetic
+dejan = dejar | leave behind
+microbios = microbio | microbes
+equipo = equipo | team
+universidad = universidad | university
+copenhague = Copenhague | Copenhagen
+demostró = demostrar | showed
+revista = revista | journal
+molecular = Molecular | Molecular
+ecology = Ecology | Ecology
+resources = Resources | Resources
+basta = bastar | it is enough
+frotarlo = frotar | to rub it
+hisopo = hisopo | cotton swab
+detectar = detectar | to detect
+tejones = tejón | badgers
+bisontes = bisonte | bison
+sapos = sapo | toads
+aves = ave | birds
+reserva = reserva | nature reserve
+danesa = danés | Danish
+lille = Lille | Lille
+vildmose = Vildmose | Vildmose
+se = se | itself (se identificaron = were identified)
+identificaron = identificar | were identified
+especies = especie | species
+vertebrados = vertebrado | vertebrates
+decenas = decena | dozens
+géneros = género | genera
+invertebrados = invertebrado | invertebrates
+técnica = técnica | technique
+embargo = embargo | however (sin embargo)
+perfeccionarse = perfeccionar | be perfected
+captó = captar | picked up
+pequeña = pequeño | small
+conocidas = conocido | known
+zona = zona | area
+briólogo = briólogo | moss expert
+francisco = Francisco | Francisco
+lara = Lara | Lara
+autónoma = autónomo | Autonomous
+madrid = Madrid | Madrid
+arrancar = arrancar | pulling up
+pesebre = pesebre | nativity scene
+navideño = navideño | Christmas
+destruye = destruir | destroys
+variedad = variedad | variety
+vida = vida | life
+habita = habitar | lives
+él = él | it
+existe = existir | there is
+riesgo = riesgo | risk
+llevarse = llevar | taking away
+amenazadas = amenazado | threatened
+ya = ya | since (ya que)
+resulta = resultar | it is
+difícil = difícil | difficult
+distinguir = distinguir | to distinguish
+unas = uno | some (unas de otras = from one another)
+piedra = piedra | stone
+tardar = tardar | take (time)
+recuperar = recuperar | recovering
+capa = capa | layer
+comunidades = comunidad | regions
+multas = multa | fines
+euros = euro | euros
+arrancarlo = arrancar | pulling it up
