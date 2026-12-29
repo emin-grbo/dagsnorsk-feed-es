@@ -1,0 +1,206 @@
+id: 2027-01-05-se-estan-usando
+date: 2027-01-05
+source: Global Voices | Se están usando deepfakes generados por IA de figuras de confianza para promocionar medicamentos no autorizados en Bangladesh, by Sanjib Chaudhary | https://es.globalvoices.org/2026/12/25/se-estan-usando-deepfakes-generados-por-ia-de-figuras-de-confianza-para-promocionar-medicamentos-no-autorizados-en-bangladesh/ | CC BY 3.0
+topic: Tecnología | Technology
+
+== A2
+title: Videos falsos venden medicinas en Bangladesh
+En Bangladesh, algunos delincuentes usan la inteligencia artificial para vender medicinas.
+Hacen videos falsos con la cara y la voz de médicos y otras personas famosas.
+El doctor Jahangir Kabir habla de salud en YouTube.
+En 2025, algunas páginas de Facebook usaron su nombre para vender productos.
+El doctor dijo que él no vende medicinas.
+Muchos de estos productos no están aprobados y pueden ser peligrosos.
+La policía arrestó al menos a 14 personas.
+También da un consejo: verificar la aprobación oficial antes de comprar medicinas en línea.
+-- glosses
+videos = video | videos
+falsos = falso | fake
+venden = vender | sell
+medicinas = medicina | medicines
+bangladesh = Bangladesh | Bangladesh
+delincuentes = delincuente | criminals
+usan = usar | use
+inteligencia = inteligencia | intelligence
+artificial = artificial | artificial
+vender = vender | to sell
+cara = cara | face
+voz = voz | voice
+médicos = médico | doctors
+famosas = famoso | famous
+doctor = doctor | doctor
+jahangir = Jahangir | Jahangir
+kabir = Kabir | Kabir
+habla = hablar | talks
+salud = salud | health
+youtube = YouTube | YouTube
+páginas = página | pages
+facebook = Facebook | Facebook
+usaron = usar | used
+nombre = nombre | name
+productos = producto | products
+vende = vender | sells
+aprobados = aprobado | approved
+peligrosos = peligroso | dangerous
+policía = policía | police
+arrestó = arrestar | arrested
+menos = menos | least (al menos = at least)
+consejo = consejo | piece of advice
+verificar = verificar | to check
+aprobación = aprobación | approval
+oficial = oficial | official
+comprar = comprar | buying
+línea = línea | line (en línea = online)
+
+== B1
+title: Usan videos falsos de médicos para vender medicinas en Bangladesh
+En Bangladesh hay estafadores que usan la inteligencia artificial para copiar la cara y la voz de personas de confianza.
+Con esos videos falsos, llamados deepfakes, venden medicinas y suplementos que muchas veces no están aprobados.
+En abril de 2025, el doctor Jahangir Kabir explicó que él no vendía medicinas.
+Varias páginas de Facebook usaban su nombre para promocionar productos dudosos.
+Un predicador islámico muy popular, Mizanur Rahman Azhari, también vio videos falsos con su imagen y les dijo a sus seguidores que no eran reales.
+La policía arrestó al menos a 14 personas, pero retirar los anuncios es difícil y muchas publicaciones siguieron en línea durante semanas.
+La policía recomienda verificar la aprobación oficial de un producto antes de comprarlo en línea.
+-- glosses
+usan = usar | they use
+videos = video | videos
+falsos = falso | fake
+médicos = médico | doctors
+vender = vender | to sell
+medicinas = medicina | medicines
+bangladesh = Bangladesh | Bangladesh
+estafadores = estafador | scammers
+inteligencia = inteligencia | intelligence
+artificial = artificial | artificial
+copiar = copiar | to copy
+cara = cara | face
+voz = voz | voice
+confianza = confianza | trust (de confianza = trusted)
+llamados = llamado | called
+deepfakes = deepfake | deepfakes
+venden = vender | they sell
+suplementos = suplemento | supplements
+veces = vez | times (muchas veces = often)
+aprobados = aprobado | approved
+abril = abril | April
+doctor = doctor | doctor
+jahangir = Jahangir | Jahangir
+kabir = Kabir | Kabir
+explicó = explicar | explained
+vendía = vender | sold
+páginas = página | pages
+facebook = Facebook | Facebook
+usaban = usar | were using
+nombre = nombre | name
+promocionar = promocionar | to promote
+productos = producto | products
+dudosos = dudoso | dubious
+predicador = predicador | preacher
+islámico = islámico | Islamic
+popular = popular | popular
+mizanur = Mizanur | Mizanur
+rahman = Rahman | Rahman
+azhari = Azhari | Azhari
+imagen = imagen | image
+seguidores = seguidor | followers
+reales = real | real
+policía = policía | police
+arrestó = arrestar | arrested
+menos = menos | least (al menos = at least)
+retirar = retirar | removing
+anuncios = anuncio | ads
+difícil = difícil | difficult
+publicaciones = publicación | posts
+siguieron = seguir | stayed
+línea = línea | line (en línea = online)
+recomienda = recomendar | recommends
+verificar = verificar | checking
+aprobación = aprobación | approval
+oficial = oficial | official
+producto = producto | product
+comprarlo = comprar | buying it
+
+== B2
+title: Usan deepfakes para promocionar medicamentos no autorizados en Bangladesh
+En Bangladesh circulan anuncios falsos que utilizan inteligencia artificial para clonar la cara y la voz de médicos y de un popular predicador islámico.
+Muchos de los productos que promocionan no están aprobados y pueden resultar peligrosos para la salud.
+“El doctor Jahangir Kabir no vende medicinas”, aclaró el propio médico en una conferencia de prensa en abril de 2025.
+Según un estudio de Dismislab, al menos 17 páginas suplantaron a la doctora Tasnim Jara entre abril y agosto de 2025, y sus publicaciones se reprodujeron más de 543.000 veces.
+La policía ha arrestado al menos a 14 personas, de entre 19 y 28 años, en dos casos relacionados con estos fraudes.
+Sin embargo, retirar los anuncios no resulta sencillo: Jara afirmó que había recibido poco apoyo de las plataformas, y muchas publicaciones permanecieron en línea durante semanas.
+La policía recomienda verificar la aprobación oficial de cualquier producto antes de comprarlo y denunciar los fraudes en la estación más cercana.
+-- glosses
+usan = usar | they use
+deepfakes = deepfake | deepfakes
+promocionar = promocionar | to promote
+medicamentos = medicamento | medicines
+autorizados = autorizado | authorised
+bangladesh = Bangladesh | Bangladesh
+circulan = circular | are circulating
+anuncios = anuncio | ads
+falsos = falso | fake
+utilizan = utilizar | use
+inteligencia = inteligencia | intelligence
+artificial = artificial | artificial
+clonar = clonar | to clone
+cara = cara | face
+voz = voz | voice
+médicos = médico | doctors
+popular = popular | popular
+predicador = predicador | preacher
+islámico = islámico | Islamic
+productos = producto | products
+promocionan = promocionar | they promote
+aprobados = aprobado | approved
+resultar = resultar | turn out to be
+peligrosos = peligroso | dangerous
+salud = salud | health
+doctor = doctor | doctor
+jahangir = Jahangir | Jahangir
+kabir = Kabir | Kabir
+vende = vender | sells
+medicinas = medicina | medicines
+aclaró = aclarar | clarified
+propio = propio | himself (el propio médico = the doctor himself)
+médico = médico | doctor
+conferencia = conferencia | conference
+prensa = prensa | press
+abril = abril | April
+estudio = estudio | study
+dismislab = Dismislab | Dismislab
+menos = menos | least (al menos = at least)
+páginas = página | pages
+suplantaron = suplantar | impersonated
+doctora = doctor | doctor
+tasnim = Tasnim | Tasnim
+jara = Jara | Jara
+agosto = agosto | August
+publicaciones = publicación | posts
+se = se | itself (se reprodujeron = were played)
+reprodujeron = reproducir | were played
+policía = policía | police
+arrestado = arrestar | arrested
+casos = caso | cases
+relacionados = relacionado | related
+fraudes = fraude | frauds
+embargo = embargo | however (sin embargo)
+retirar = retirar | removing
+resulta = resultar | is proving
+sencillo = sencillo | simple
+afirmó = afirmar | stated
+había = haber | had
+recibido = recibir | received
+apoyo = apoyo | support
+plataformas = plataforma | platforms
+permanecieron = permanecer | remained
+línea = línea | line (en línea = online)
+recomienda = recomendar | recommends
+verificar = verificar | checking
+aprobación = aprobación | approval
+oficial = oficial | official
+cualquier = cualquiera | any
+producto = producto | product
+comprarlo = comprar | buying it
+denunciar = denunciar | reporting
+estación = estación | station
+cercana = cercano | near (más cercana = nearest)
