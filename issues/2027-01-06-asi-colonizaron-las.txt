@@ -1,0 +1,214 @@
+id: 2027-01-06-asi-colonizaron-las
+date: 2027-01-06
+source: Agencia SINC | Así colonizaron las tortugas bobas las playas españolas: impulsadas por el cambio climático | https://www.agenciasinc.es/Noticias/asi-colonizaron-las-tortugas-bobas-las-playas-espanolas-impulsadas-por-el-cambio-climatico | CC BY 4.0
+topic: Naturaleza | Nature
+
+== A2
+title: Las tortugas bobas llegan a las playas de España
+La tortuga boba vive en el mar.
+Las hembras ponen sus huevos muchas veces en la playa donde nacieron.
+Durante mucho tiempo, las playas de España fueron demasiado frías para los huevos.
+Pero el planeta se calienta, y desde 2010 la arena tiene la temperatura necesaria.
+Un equipo de científicos estudió 69 nidos entre 2001 y 2023.
+Muchas de estas tortugas tienen su origen en Grecia.
+Una hembra puso huevos en 2006 y volvió a la misma región en 2016.
+Desde entonces hay muchos más nidos.
+-- glosses
+tortugas = tortuga | turtles
+bobas = bobo | silly (tortuga boba = loggerhead turtle)
+llegan = llegar | arrive
+playas = playa | beaches
+españa = España | Spain
+tortuga = tortuga | turtle
+boba = bobo | silly (tortuga boba = loggerhead turtle)
+vive = vivir | lives
+mar = mar | sea
+hembras = hembra | females
+ponen = poner | lay
+huevos = huevo | eggs
+veces = vez | times (muchas veces = often)
+playa = playa | beach
+nacieron = nacer | they were born
+tiempo = tiempo | time
+demasiado = demasiado | too
+frías = frío | cold
+planeta = planeta | planet
+se = se | itself (se calienta = is warming up)
+calienta = calentar | warms
+arena = arena | sand
+temperatura = temperatura | temperature
+necesaria = necesario | necessary
+equipo = equipo | team
+científicos = científico | scientists
+estudió = estudiar | studied
+nidos = nido | nests
+origen = origen | origin
+grecia = Grecia | Greece
+hembra = hembra | female
+puso = poner | laid
+volvió = volver | returned
+región = región | region
+
+== B1
+title: El cambio climático trae tortugas bobas a España
+Antes, la tortuga boba hacía casi todos sus nidos en el este del Mediterráneo, porque la costa española era demasiado fría para los huevos.
+Las hembras suelen volver a la playa donde nacieron para poner sus huevos.
+Sin embargo, el calentamiento global está cambiando esta situación.
+Investigadores de dos universidades de Barcelona estudiaron los nidos de la costa española entre 2001 y 2023.
+Al principio hubo pocos nidos, pero desde 2010 la arena alcanza de forma constante la temperatura necesaria.
+En 2016 volvió una hembra que había puesto huevos en la misma región diez años antes.
+Según el análisis genético, el 86 % de los nidos tenía un origen exclusivamente mediterráneo, sobre todo griego.
+Para los autores, es importante continuar el seguimiento para proteger la especie.
+-- glosses
+cambio = cambio | change
+climático = climático | climate
+trae = traer | brings
+tortugas = tortuga | turtles
+bobas = bobo | silly (tortuga boba = loggerhead turtle)
+españa = España | Spain
+tortuga = tortuga | turtle
+boba = bobo | silly (tortuga boba = loggerhead turtle)
+hacía = hacer | made
+nidos = nido | nests
+este = este | east
+mediterráneo = mediterráneo | Mediterranean
+costa = costa | coast
+española = español | Spanish
+demasiado = demasiado | too
+fría = frío | cold
+huevos = huevo | eggs
+hembras = hembra | females
+suelen = soler | usually do
+volver = volver | return
+playa = playa | beach
+nacieron = nacer | they were born
+poner = poner | to lay
+embargo = embargo | however (sin embargo)
+calentamiento = calentamiento | warming
+global = global | global
+cambiando = cambiar | changing
+situación = situación | situation
+investigadores = investigador | researchers
+universidades = universidad | universities
+barcelona = Barcelona | Barcelona
+estudiaron = estudiar | studied
+principio = principio | beginning (al principio = at first)
+hubo = haber | there were
+arena = arena | sand
+alcanza = alcanzar | reaches
+forma = forma | way (de forma constante = consistently)
+constante = constante | constant
+temperatura = temperatura | temperature
+necesaria = necesario | necessary
+volvió = volver | returned
+hembra = hembra | female
+puesto = poner | laid
+región = región | region
+análisis = análisis | analysis
+genético = genético | genetic
+origen = origen | origin
+exclusivamente = exclusivamente | exclusively
+sobre = sobre | above (sobre todo = mainly)
+griego = griego | Greek
+autores = autor | authors
+importante = importante | important
+continuar = continuar | to continue
+seguimiento = seguimiento | monitoring
+proteger = proteger | to protect
+especie = especie | species
+
+== B2
+title: Las tortugas bobas colonizan España impulsadas por el cambio climático
+La costa mediterránea española se consideró tradicionalmente demasiado fría para el desarrollo de los embriones de la tortuga boba, que anidaba casi en exclusiva en el Mediterráneo oriental.
+Sin embargo, un estudio publicado en la revista PNAS muestra cómo el calentamiento global ha favorecido la formación de una población reproductora en España.
+El equipo, liderado por investigadores de la Universitat de Barcelona y la Universitat Autònoma de Barcelona, analizó 69 nidos registrados entre 2001 y 2023.
+A partir de 2010, la arena comenzó a superar de forma constante el umbral térmico necesario para la incubación: al menos 35 días consecutivos a 25 grados.
+El primer regreso confirmado de una hembra llegó en 2016: había anidado en la misma región diez años antes.
+Desde entonces, la actividad reproductora ha aumentado con fuerza.
+El 86 % de los nidos analizados genéticamente tenía un origen exclusivamente mediterráneo, y más de la mitad presentaba indicios de mezcla entre poblaciones distintas.
+Los autores consideran clave mantener el seguimiento genómico para orientar la conservación.
+-- glosses
+tortugas = tortuga | turtles
+bobas = bobo | silly (tortuga boba = loggerhead turtle)
+colonizan = colonizar | colonise
+españa = España | Spain
+impulsadas = impulsar | driven
+cambio = cambio | change
+climático = climático | climate
+costa = costa | coast
+mediterránea = mediterráneo | Mediterranean
+española = español | Spanish
+se = se | itself (se consideró = was considered)
+consideró = considerar | considered
+tradicionalmente = tradicionalmente | traditionally
+demasiado = demasiado | too
+fría = frío | cold
+desarrollo = desarrollo | development
+embriones = embrión | embryos
+tortuga = tortuga | turtle
+boba = bobo | silly (tortuga boba = loggerhead turtle)
+anidaba = anidar | nested
+exclusiva = exclusiva | exclusive right (en exclusiva = exclusively)
+mediterráneo = mediterráneo | Mediterranean
+oriental = oriental | eastern
+embargo = embargo | however (sin embargo)
+estudio = estudio | study
+publicado = publicar | published
+revista = revista | journal
+pnas = PNAS | PNAS (science journal)
+muestra = mostrar | shows
+calentamiento = calentamiento | warming
+global = global | global
+favorecido = favorecer | favoured
+formación = formación | formation
+población = población | population
+reproductora = reproductor | breeding
+equipo = equipo | team
+liderado = liderar | led
+investigadores = investigador | researchers
+universitat = Universitat | University
+barcelona = Barcelona | Barcelona
+autònoma = Autònoma | Autonomous
+analizó = analizar | analysed
+nidos = nido | nests
+registrados = registrar | recorded
+partir = partir | starting (a partir de = from)
+arena = arena | sand
+comenzó = comenzar | began
+superar = superar | to exceed
+forma = forma | way (de forma constante = consistently)
+constante = constante | constant
+umbral = umbral | threshold
+térmico = térmico | thermal
+necesario = necesario | necessary
+incubación = incubación | incubation
+al = a | to the (al menos = at least)
+consecutivos = consecutivo | consecutive
+grados = grado | degrees
+regreso = regreso | return
+confirmado = confirmar | confirmed
+hembra = hembra | female
+llegó = llegar | came
+anidado = anidar | nested
+región = región | region
+actividad = actividad | activity
+aumentado = aumentar | increased
+fuerza = fuerza | strength (con fuerza = strongly)
+analizados = analizar | analysed
+genéticamente = genéticamente | genetically
+origen = origen | origin
+exclusivamente = exclusivamente | exclusively
+mitad = mitad | half
+presentaba = presentar | showed
+indicios = indicio | signs
+mezcla = mezcla | mixing
+poblaciones = población | populations
+distintas = distinto | different
+autores = autor | authors
+consideran = considerar | consider
+clave = clave | key
+mantener = mantener | to maintain
+seguimiento = seguimiento | monitoring
+genómico = genómico | genomic
+orientar = orientar | to guide
+conservación = conservación | conservation
