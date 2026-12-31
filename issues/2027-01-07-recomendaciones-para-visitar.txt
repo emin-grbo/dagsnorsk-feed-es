@@ -1,0 +1,210 @@
+id: 2027-01-07-recomendaciones-para-visitar
+date: 2027-01-07
+source: Argentina.gob.ar | Recomendaciones para visitar los Parques Nacionales de Patagonia Norte este verano | https://www.argentina.gob.ar/noticias/recomendaciones-para-visitar-los-parques-nacionales-de-patagonia-norte-este-verano | CC BY 4.0
+topic: Naturaleza | Nature
+
+== A2
+title: Consejos para visitar los parques de la Patagonia
+Miles de turistas visitan cada año los parques nacionales del norte de la Patagonia, en Argentina.
+Allí el clima puede cambiar muy rápido.
+Por eso, los parques dan varios consejos para el verano.
+Los visitantes no pueden llevar mascotas ni drones.
+Tampoco pueden hacer fuego fuera de los campings autorizados.
+En muchos lugares no hay señal de celular.
+Es buena idea avisar antes a la familia.
+En los parques nadie recoge la basura.
+Cada persona debe volver con su basura.
+Los visitantes tampoco deben dar comida a los animales.
+-- glosses
+consejos = consejo | tips
+visitar = visitar | visiting
+parques = parque | parks
+patagonia = Patagonia | Patagonia
+miles = mil | thousands
+turistas = turista | tourists
+visitan = visitar | visit
+nacionales = nacional | national
+norte = norte | north
+argentina = Argentina | Argentina
+clima = clima | weather
+cambiar = cambiar | change
+rápido = rápido | quickly
+por = por | for (por eso = that is why)
+verano = verano | summer
+visitantes = visitante | visitors
+llevar = llevar | bring
+mascotas = mascota | pets
+drones = dron | drones
+fuego = fuego | fire
+campings = camping | campsites
+autorizados = autorizado | authorised
+lugares = lugar | places
+señal = señal | signal
+celular = celular | cell phone
+buena = bueno | good
+idea = idea | idea
+avisar = avisar | to tell
+antes = antes | beforehand
+familia = familia | family
+recoge = recoger | collects
+basura = basura | garbage
+volver = volver | go back
+comida = comida | food
+animales = animal | animals
+
+== B1
+title: Qué deben saber los visitantes de los parques de la Patagonia
+La Administración de Parques Nacionales de Argentina lanzó la campaña Solo Huellas para el verano de 2026-2027.
+La campaña da consejos a quienes visitan cinco parques del norte de la Patagonia, como Nahuel Huapi y Los Alerces.
+Son ambientes naturales donde el clima puede cambiar de repente y pueden caer árboles o piedras.
+Muchas zonas no tienen señal de celular, y por eso es importante que los visitantes avisen a su familia antes de salir.
+Las mascotas y los drones están prohibidos, y solo se puede hacer fuego en campings autorizados.
+Tampoco hay recolección de basura, así que cada persona debe volver con sus residuos.
+En Nahuel Huapi y Lanín es obligatorio registrarse antes de salir a la montaña.
+-- glosses
+visitantes = visitante | visitors
+parques = parque | parks
+patagonia = Patagonia | Patagonia
+administración = administración | administration
+nacionales = nacional | national
+argentina = Argentina | Argentina
+lanzó = lanzar | launched
+campaña = campaña | campaign
+solo = solo | only
+huellas = huella | footprints
+verano = verano | summer
+consejos = consejo | tips
+visitan = visitar | visit
+norte = norte | north
+nahuel = Nahuel | Nahuel (Nahuel Huapi)
+huapi = Huapi | Huapi (Nahuel Huapi)
+alerces = Alerces | Alerces (Los Alerces)
+son = ser | they are
+ambientes = ambiente | environments
+naturales = natural | natural
+clima = clima | weather
+cambiar = cambiar | change
+repente = repente | suddenly (de repente)
+caer = caer | fall
+árboles = árbol | trees
+piedras = piedra | rocks
+zonas = zona | areas
+señal = señal | signal
+celular = celular | cell phone
+por = por | for (por eso = that is why)
+importante = importante | important
+avisen = avisar | tell
+familia = familia | family
+salir = salir | going out
+mascotas = mascota | pets
+drones = dron | drones
+prohibidos = prohibido | forbidden
+se = se | one (se puede = one can)
+fuego = fuego | fire
+campings = camping | campsites
+autorizados = autorizado | authorised
+recolección = recolección | collection
+basura = basura | garbage
+así = así | so (así que)
+volver = volver | go back
+residuos = residuo | waste
+lanín = Lanín | Lanín
+obligatorio = obligatorio | compulsory
+registrarse = registrar | to register
+montaña = montaña | mountains
+
+== B2
+title: Recomendaciones para visitar los parques nacionales del norte de la Patagonia
+La Administración de Parques Nacionales de Argentina lanzó la campaña Solo Huellas para la temporada de verano 2026-2027.
+La iniciativa difunde recomendaciones y cuidados para quienes visitan los parques Lanín, Nahuel Huapi, Los Arrayanes, Lago Puelo y Los Alerces.
+El organismo advierte que son ambientes dinámicos y a menudo impredecibles, expuestos a cambios bruscos del clima, aludes y crecidas de ríos.
+Debido a la emergencia ígnea declarada en la Patagonia, el fuego solo está permitido en campings habilitados que cuenten con servicios y responsables autorizados.
+Las mascotas, el esquí acuático y los drones también están prohibidos, salvo que estos últimos tengan una autorización especial.
+Como no hay recolección de basura, cada visitante debe regresar con sus propios residuos.
+Quienes quieran hacer una salida de montaña en Nahuel Huapi o Lanín están obligados a registrarse en las 48 horas previas y deben consultar el pronóstico por posibles alertas meteorológicas.
+En los caminos, los vehículos deben circular a 40 km/h.
+-- glosses
+recomendaciones = recomendación | recommendations
+visitar = visitar | visiting
+parques = parque | parks
+nacionales = nacional | national
+norte = norte | north
+patagonia = Patagonia | Patagonia
+administración = administración | administration
+argentina = Argentina | Argentina
+lanzó = lanzar | launched
+campaña = campaña | campaign
+solo = solo | only
+huellas = huella | footprints
+temporada = temporada | season
+verano = verano | summer
+iniciativa = iniciativa | initiative
+difunde = difundir | shares
+cuidados = cuidado | precautions
+visitan = visitar | visit
+lanín = Lanín | Lanín
+nahuel = Nahuel | Nahuel (Nahuel Huapi)
+huapi = Huapi | Huapi (Nahuel Huapi)
+arrayanes = Arrayanes | Arrayanes (Los Arrayanes)
+lago = lago | lake (Lago Puelo)
+puelo = Puelo | Puelo (Lago Puelo)
+alerces = Alerces | Alerces (Los Alerces)
+organismo = organismo | agency
+advierte = advertir | warns
+son = ser | they are
+ambientes = ambiente | environments
+dinámicos = dinámico | dynamic
+menudo = menudo | often (a menudo)
+impredecibles = impredecible | unpredictable
+expuestos = expuesto | exposed
+cambios = cambio | changes
+bruscos = brusco | sudden
+clima = clima | weather
+aludes = alud | avalanches / landslides
+crecidas = crecida | floods
+ríos = río | rivers
+debido = debido | due (debido a = due to)
+emergencia = emergencia | emergency
+ígnea = ígneo | fire (emergencia ígnea = fire emergency)
+declarada = declarar | declared
+fuego = fuego | fire
+permitido = permitido | allowed
+campings = camping | campsites
+habilitados = habilitado | authorised
+cuenten = contar | have (contar con = to have)
+servicios = servicio | facilities
+responsables = responsable | people in charge
+autorizados = autorizado | authorised
+mascotas = mascota | pets
+esquí = esquí | skiing
+acuático = acuático | water (esquí acuático = waterskiing)
+drones = dron | drones
+prohibidos = prohibido | forbidden
+salvo = salvo | unless (salvo que)
+últimos = último | last (estos últimos = the latter)
+tengan = tener | have
+autorización = autorización | authorisation
+especial = especial | special
+como = como | since
+recolección = recolección | collection
+basura = basura | garbage
+visitante = visitante | visitor
+regresar = regresar | go back
+propios = propio | own
+residuos = residuo | waste
+quieran = querer | want
+salida = salida | outing
+montaña = montaña | mountain
+obligados = obligado | required
+registrarse = registrar | to register
+horas = hora | hours
+previas = previo | before
+consultar = consultar | check
+pronóstico = pronóstico | forecast
+posibles = posible | possible
+alertas = alerta | warnings
+meteorológicas = meteorológico | weather
+caminos = camino | roads
+vehículos = vehículo | vehicles
+circular = circular | travel
+km/h = km/h | km/h
