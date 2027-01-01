@@ -1,0 +1,197 @@
+id: 2027-01-08-netflix-estrena-serie
+date: 2027-01-08
+source: Global Voices | Netflix estrena serie original pakistaní en medio de prohibición encubierta en India, by Masudul Zarif | https://es.globalvoices.org/2026/12/30/netflix-estrena-serie-original-pakistani-en-medio-de-prohibicion-encubierta-en-india/ | CC BY 3.0
+topic: Televisión | Television
+
+== A2
+title: Problemas en India para una serie de Pakistán
+Netflix tiene una nueva serie de Pakistán.
+Es su primera serie en urdu, un idioma de Pakistán.
+La serie cuenta seis historias de amor.
+Muchos actores famosos trabajan en ella.
+Netflix anunció el estreno para el 4 de diciembre de 2026.
+Pero en India algunas personas criticaron esto en internet.
+Un grupo de trabajadores del cine escribió al primer ministro.
+Según los medios de India, Netflix decidió no estrenar la serie allí.
+Netflix no confirmó la noticia.
+Los artistas de Pakistán tienen problemas en India desde hace años.
+-- glosses
+problemas = problema | problems
+india = India | India
+serie = serie | series
+pakistán = Pakistán | Pakistan
+netflix = Netflix | Netflix
+nueva = nuevo | new
+urdu = urdu | Urdu
+idioma = idioma | language
+cuenta = contar | tells
+historias = historia | stories
+amor = amor | love
+actores = actor | actors
+famosos = famoso | famous
+trabajan = trabajar | work
+ella = ella | it
+anunció = anunciar | announced
+estreno = estreno | premiere
+diciembre = diciembre | December
+criticaron = criticar | criticised
+internet = internet | internet
+grupo = grupo | group
+trabajadores = trabajador | workers
+cine = cine | film industry
+escribió = escribir | wrote
+primer = primero | prime (primer ministro = prime minister)
+ministro = ministro | minister
+medios = medio | media
+decidió = decidir | decided
+estrenar = estrenar | to release
+confirmó = confirmar | confirmed
+noticia = noticia | news
+artistas = artista | artists
+hace = hacer | for (desde hace años = for years)
+
+== B1
+title: Una serie pakistaní de Netflix encuentra rechazo en India
+Netflix programó para el 4 de diciembre de 2026 el estreno mundial de su primera serie en urdu.
+La serie es pakistaní y cuenta seis historias de amor a lo largo de tres generaciones.
+Cuando aparecieron los afiches, algunos usuarios indios preguntaron por qué la serie iba a estrenarse también en su país.
+Una asociación de trabajadores del cine también le escribió una carta al primer ministro, porque no quiere que la serie se estrene en India.
+Según los medios indios, Netflix decidió no estrenarla allí, aunque la empresa no confirmó la decisión.
+Desde 2016 existe una prohibición no oficial contra los artistas pakistaníes que trabajan en India.
+Las medidas fueron más duras en 2025, después de un ataque que mató a 26 personas en Cachemira.
+-- glosses
+serie = serie | series
+pakistaní = pakistaní | Pakistani
+netflix = Netflix | Netflix
+encuentra = encontrar | meets
+rechazo = rechazo | rejection
+india = India | India
+programó = programar | scheduled
+diciembre = diciembre | December
+estreno = estreno | premiere
+mundial = mundial | worldwide
+urdu = urdu | Urdu
+cuenta = contar | tells
+historias = historia | stories
+amor = amor | love
+largo = largo | length (a lo largo de = over)
+generaciones = generación | generations
+aparecieron = aparecer | appeared
+afiches = afiche | posters
+usuarios = usuario | users
+indios = indio | Indian
+preguntaron = preguntar | asked
+por = por | why (por qué)
+qué = qué | why (por qué)
+estrenarse = estrenar | to be released
+asociación = asociación | association
+trabajadores = trabajador | workers
+cine = cine | film industry
+escribió = escribir | wrote
+carta = carta | letter
+primer = primero | prime (primer ministro = prime minister)
+ministro = ministro | minister
+se = se | itself (se estrene = is released)
+estrene = estrenar | is released
+medios = medio | media
+decidió = decidir | decided
+estrenarla = estrenar | to release it
+empresa = empresa | company
+confirmó = confirmar | confirmed
+decisión = decisión | decision
+existe = existir | exists
+prohibición = prohibición | ban
+oficial = oficial | official
+artistas = artista | artists
+pakistaníes = pakistaní | Pakistani
+trabajan = trabajar | work
+medidas = medida | measures
+duras = duro | harsh
+ataque = ataque | attack
+mató = matar | killed
+cachemira = Cachemira | Kashmir
+
+== B2
+title: El estreno de una serie pakistaní de Netflix choca con el rechazo en India
+La serie pakistaní «Todo el amor que llevan nuestros corazones», la primera de Netflix en urdu, tenía previsto su estreno mundial para el 4 de diciembre de 2026.
+Basada en una novela de Farhat Ishtiaq, reúne a grandes estrellas del cine y la televisión de Pakistán.
+El rechazo comenzó casi en cuanto aparecieron los afiches: la Asociación de Trabajadores del Cine de India pidió por carta al primer ministro, Narendra Modi, que impidiera el estreno en el país.
+Según medios indios, la plataforma decidió no ofrecerla allí, aunque ni Netflix ni el Ministerio de Información y Radiodifusión confirmaron públicamente la decisión.
+El conflicto viene de lejos: tras un ataque contra una base militar en 2016, las entidades del cine anunciaron una prohibición no oficial para los artistas pakistaníes.
+En 2025, después de otro ataque en Cachemira, el Gobierno pidió a las plataformas que dejaran de ofrecer contenido de Pakistán.
+El ministro pakistaní Ahsan Iqbal acusó a India de intentar convertir el arte y la cultura en un arma.
+-- glosses
+estreno = estreno | premiere
+serie = serie | series
+pakistaní = pakistaní | Pakistani
+netflix = Netflix | Netflix
+choca = chocar | clashes
+rechazo = rechazo | rejection
+india = India | India
+amor = amor | love
+llevan = llevar | carry
+corazones = corazón | hearts
+urdu = urdu | Urdu
+previsto = prever | planned
+mundial = mundial | worldwide
+diciembre = diciembre | December
+basada = basar | based
+novela = novela | novel
+farhat = Farhat | Farhat
+ishtiaq = Ishtiaq | Ishtiaq
+reúne = reunir | brings together
+grandes = grande | big
+estrellas = estrella | stars
+cine = cine | cinema
+televisión = televisión | television
+pakistán = Pakistán | Pakistan
+comenzó = comenzar | began
+cuanto = cuanto | as soon as (en cuanto)
+aparecieron = aparecer | appeared
+afiches = afiche | posters
+asociación = asociación | association
+trabajadores = trabajador | workers
+pidió = pedir | asked
+carta = carta | letter
+primer = primero | prime (primer ministro = prime minister)
+ministro = ministro | minister
+narendra = Narendra | Narendra
+modi = Modi | Modi
+impidiera = impedir | prevent
+medios = medio | media
+indios = indio | Indian
+plataforma = plataforma | platform
+decidió = decidir | decided
+ofrecerla = ofrecer | to offer it
+ministerio = ministerio | ministry
+información = información | information
+radiodifusión = radiodifusión | broadcasting
+confirmaron = confirmar | confirmed
+públicamente = públicamente | publicly
+decisión = decisión | decision
+conflicto = conflicto | conflict
+viene = venir | comes
+lejos = lejos | far (viene de lejos = goes back a long way)
+ataque = ataque | attack
+base = base | base
+militar = militar | military
+entidades = entidad | organisations
+anunciaron = anunciar | announced
+prohibición = prohibición | ban
+oficial = oficial | official
+artistas = artista | artists
+pakistaníes = pakistaní | Pakistani
+cachemira = Cachemira | Kashmir
+gobierno = gobierno | government
+plataformas = plataforma | platforms
+dejaran = dejar | stop (dejar de = to stop)
+ofrecer = ofrecer | offering
+contenido = contenido | content
+ahsan = Ahsan | Ahsan
+iqbal = Iqbal | Iqbal
+acusó = acusar | accused
+intentar = intentar | trying
+convertir = convertir | to turn
+arte = arte | art
+cultura = cultura | culture
+arma = arma | weapon
